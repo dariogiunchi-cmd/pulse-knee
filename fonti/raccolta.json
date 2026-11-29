@@ -1,5 +1,5 @@
 {
- "generato": "2026-11-28T10:28:00Z",
+ "generato": "2026-11-29T09:25:28Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
@@ -1459,15 +1459,6 @@
       "tipi": [
        "Published Erratum"
       ]
-     },
-     {
-      "pmid": "42809374",
-      "titolo": "The Use of Unloader Bracing in the Management of Knee Osteoarthritis: A Modified Delphi Consensus Study.",
-      "rivista": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
-      "data": "2026 Sep 29",
-      "tipi": [
-       "Journal Article"
-      ]
      }
     ]
    }
@@ -1486,6 +1477,20 @@
    "dati": {
     "finestra_giorni": 30,
     "voci": [
+     {
+      "titolo": "ChondroMap: A Spatially Resolved Framework for Quantifying the Mechanical Exposure Between Cartilage and Bone Surfaces in Knee Osteoarthritis",
+      "dove": "archivio preprint",
+      "data": "2026-11-27",
+      "doi": "10.64898/2026.11.25.767888",
+      "url": "https://doi.org/10.64898/2026.11.25.767888"
+     },
+     {
+      "titolo": "Single-Stage 3D-Printed Patient-Specific Instrument–Guided Corrective Osteotomy and Total Knee Arthroplasty for Severe Extra-Articular Deformity with Advanced O",
+      "dove": "archivio preprint",
+      "data": "2026-11-28",
+      "doi": "10.21203/rs.3.rs-11573286/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11573286/v1"
+     },
      {
       "titolo": "Comparison of Clinical Outcomes Between Asymmetric Reconstruction and Mechanical Alignment Total Knee Arthroplasty for CPAK Type I Knee Osteoarthritis: A Retros",
       "dove": "archivio preprint",
@@ -1646,20 +1651,6 @@
       "data": "2026-11-18",
       "doi": "10.21203/rs.3.rs-11193068/v1",
       "url": "https://doi.org/10.21203/rs.3.rs-11193068/v1"
-     },
-     {
-      "titolo": "Implant Longevity in Total Hip and Knee Arthroplasty: A Bibliometric Analysis of the 100 Most-Cited Articles",
-      "dove": "archivio preprint",
-      "data": "2026-11-18",
-      "doi": "10.21203/rs.3.rs-11649935/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11649935/v1"
-     },
-     {
-      "titolo": "Association Between Final Intraoperative Medial Joint Laxity and One-Year Patient Satisfaction After ROSA-Assisted Medial Unicompartmental Knee Arthroplasty",
-      "dove": "archivio preprint",
-      "data": "2026-11-17",
-      "doi": "10.21203/rs.3.rs-11546258/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11546258/v1"
      }
     ],
     "nota": "preprint NON sottoposti a revisione: si leggono con questo peso, mai citati come prove"
