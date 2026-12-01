@@ -1,11 +1,20 @@
 {
- "generato": "2026-11-30T11:35:44Z",
+ "generato": "2026-12-01T18:04:44Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
    "esito": "ok",
    "dati": {
     "richiami": [
+     {
+      "recalling_firm": "DePuy Orthopaedics, Inc.",
+      "product_description": "ATTUNE FEMORAL CRUCIATE RETAINING NARROW SIZE 5N RIGHT CEMENTED\nFemoral Implant\nATTUNE CR FEM RT SZ 5 NAR CEM\nProduct number 150400225.  Knee prosthesis component.",
+      "reason_for_recall": "Size 4 implants incorrectly labeled as Size 5N on the outer boxes. If the issue is detected prior to implantation, it may result in a minor surgical delay. Implantation of an oversized device may lead to bone damage, loosening, or poor joint mechanics.",
+      "root_cause_description": "Packaging process control",
+      "event_date_initiated": "2026-10-28",
+      "recall_status": "Open, Classified",
+      "sorvegliata": true
+     },
      {
       "recalling_firm": "CORIN MEDICAL, LTD.",
       "product_description": "Unity Knee ASC Modular Handle included in the Corin UNITY ASC INSTRUMENT SYSTEM. Part Number: 1232040.",
@@ -131,15 +140,6 @@
       "event_date_initiated": "2026-05-19",
       "recall_status": "Open, Classified",
       "sorvegliata": true
-     },
-     {
-      "recalling_firm": "Think Surgical, Inc.",
-      "product_description": "TMINI Femur Tracking Array REF 109003\nUDI-DI code: M9461090030\n\nTMINI Tibia Tracking Array REF 109004\nUDI-DI code: M9461090040\n\nTMINI Miniature Robotic System is indicated as a stereotaxic instrumentation system for total knee replacement (TKA) surgery. It is to assist the surgeon by providing software-defined spatial boundaries for orientation and reference information to identifiable anatomical structures for the accurate placement of knee implant components",
-      "reason_for_recall": "Due to manufacturing/design issue where the knob on the tracking array may loosen causing potential misalignment of the array.",
-      "root_cause_description": "Process control",
-      "event_date_initiated": "2026-05-08",
-      "recall_status": "Open, Classified",
-      "sorvegliata": false
      }
     ],
     "enforcement": [
@@ -287,6 +287,18 @@
     "voci": [
      {
       "feed": "https://fetchrss.com/feed/X-CSwP0MWGVCZ8m-kc-M8t-S.rss",
+      "titolo": "Out-of-Stock – Syntocinon, solution à diluer pour solution injectable/pour perfusion",
+      "link": "https://www.swissmedic.ch/swissmedic/it/home/medicamenti-per-uso-umano/sorveglianza-del-mercato/out-of-stock/domande-approvate/out-of-stock-syntocinon-konzentrat-zur-herstellung-einer-injektions-infusionsloesung.html",
+      "data": "Mon, 30 Nov 2026 00:00:00 +0000"
+     },
+     {
+      "feed": "https://fetchrss.com/feed/X-CSwP0MWGVCZ8m-kc-M8t-S.rss",
+      "titolo": "Il nuovo sito web di Swissmedic va online",
+      "link": "https://www.swissmedic.ch/swissmedic/it/home/news/mitteilungen/neue-swissmedic-internetplattform-geht-online.html",
+      "data": "Mon, 30 Nov 2026 00:00:00 +0000"
+     },
+     {
+      "feed": "https://fetchrss.com/feed/X-CSwP0MWGVCZ8m-kc-M8t-S.rss",
       "titolo": "Ritiro di lotti – Tavneos, gélules",
       "link": "https://www.swissmedic.ch/swissmedic/it/home/medicamenti-per-uso-umano/sorveglianza-del-mercato/qualitaetsmaengel-und-chargenrueckrufe/ritiri-delle-partite/chargenrueckruf-tavneos-hartkapseln.html",
       "data": "Mon, 30 Nov 2026 00:00:00 +0000"
@@ -364,22 +376,10 @@
       "data": "Tue, 10 Nov 2026 00:00:00 +0000"
      },
      {
-      "feed": "https://fetchrss.com/feed/X-CSwP0MWGVCZ8m-kc-M8t-S.rss",
-      "titolo": "Preparati a base di NAD+: quando le offerte lifestyle hanno conseguenze penali",
-      "link": "https://www.swissmedic.ch/swissmedic/it/home/medicamenti-per-uso-umano/sorveglianza-del-mercato/medicamenti-in-internet/avvertenze-sui-medicamenti-acquistati-su-internet/nad-praeparate-wenn-lifestyle-angebote-strafrechtliche-folgen-haben.html",
-      "data": "Mon, 09 Nov 2026 00:00:00 +0000"
-     },
-     {
-      "feed": "https://fetchrss.com/feed/X-CSwP0MWGVCZ8m-kc-M8t-S.rss",
-      "titolo": "Swissmedic Journal",
-      "link": "https://www.swissmedic.ch/swissmedic/it/home/chi-siamo/pubblicazioni/swissmedic-journal.html",
-      "data": "Thu, 05 Nov 2026 00:00:00 +0000"
-     },
-     {
       "feed": "https://fetchrss.com/feed/X-CSwP0MWGVCaCbuGTNg8h6y.rss",
-      "titolo": "Ritiro di lotti – Tavneos, gélules Out-of-Stock – Kinpeygo 4 mg, gélules à libération modifiéeOut-of-Stock – Inbrija, gélule de ...",
-      "link": "https://www.swissmedic.ch/swissmedic/it/home/medicamenti-per-uso-umano/sorveglianza-del-mercato/qualitaetsmaengel-und-chargenrueckrufe/ritiri-delle-partite/chargenrueckruf-tavneos-hartkapseln.html",
-      "data": "Mon, 30 Nov 2026 10:35:00 +0000"
+      "titolo": "Out-of-Stock – Syntocinon, solution à diluer pour solution injectable/pour perfusionRitiro di lotti – Tavneos, gélules Out-of-St...",
+      "link": "https://www.swissmedic.ch/swissmedic/it/home/medicamenti-per-uso-umano/sorveglianza-del-mercato/out-of-stock/domande-approvate/out-of-stock-syntocinon-konzentrat-zur-herstellung-einer-injektions-infusionsloesung.html",
+      "data": "Mon, 30 Nov 2026 15:29:31 +0000"
      }
     ]
    }
@@ -788,6 +788,24 @@
    "dati": {
     "video": [
      {
+      "canale": "Stryker",
+      "titolo": "Dr. Sanders' Zip experience",
+      "link": "https://www.youtube.com/watch?v=4F7eKgPNyiQ",
+      "data": "2026-12-01"
+     },
+     {
+      "canale": "Arthrex",
+      "titolo": "SpeedPearl: Using a Scope Holder for Stable Visualization During Percutaneous Pars Repair",
+      "link": "https://www.youtube.com/shorts/ZV-uq7hOjLo",
+      "data": "2026-11-30"
+     },
+     {
+      "canale": "Arthrex",
+      "titolo": "Synergy Power™ System: One Unified System. Every Role Supported",
+      "link": "https://www.youtube.com/watch?v=qPYaO0o3G1A",
+      "data": "2026-11-30"
+     },
+     {
       "canale": "Arthrex",
       "titolo": "High Monocyte Technique With the ACP Max™ PRP System",
       "link": "https://www.youtube.com/watch?v=R-H8l1dJWyg",
@@ -810,24 +828,6 @@
       "titolo": "DS Sports Center Ep#1: Lower Trapezius Transfer featuring Dr. Bassem Elhassan & Dr. Peter Chalmers",
       "link": "https://www.youtube.com/watch?v=_lpWbiWYLU8",
       "data": "2026-11-18"
-     },
-     {
-      "canale": "DePuy Synthes",
-      "titolo": "Lateral Ankle Repair with Augmentationfeaturing Dr. Park using Gryphon Flex KnotlessAnchor",
-      "link": "https://www.youtube.com/watch?v=Vd0k2rma4K0",
-      "data": "2026-11-17"
-     },
-     {
-      "canale": "DePuy Synthes",
-      "titolo": "Posterior Labral Repair featuring Dr. Larry Gulotta using Gryphon Flex Knotless",
-      "link": "https://www.youtube.com/watch?v=gDbKtZ5SO1M",
-      "data": "2026-11-17"
-     },
-     {
-      "canale": "DePuy Synthes",
-      "titolo": "Lateral Extra Articular Tenodesis (LET) featuring Dr. Miho Tanaka using Gryphon Flex Knotless Anchor",
-      "link": "https://www.youtube.com/watch?v=uCL0NYBdAh4",
-      "data": "2026-11-17"
      }
     ]
    }
@@ -1451,15 +1451,6 @@
       "tipi": [
        "Journal Article"
       ]
-     },
-     {
-      "pmid": "42821083",
-      "titolo": "Correction: Genicular Artery Embolization for Chronic Knee Pain: Expert Consensus Recommendations on Indications, Technique and Clinical Care Using a Delphi Process.",
-      "rivista": "Cardiovascular and interventional radiology",
-      "data": "2026 Nov",
-      "tipi": [
-       "Published Erratum"
-      ]
      }
     ]
    }
@@ -1478,6 +1469,20 @@
    "dati": {
     "finestra_giorni": 30,
     "voci": [
+     {
+      "titolo": "Ambulatory Hip and Knee Joint Replacement at Scale in the NHS: A Service Evaluation of the South West Ambulatory Orthopaedic Centre",
+      "dove": "archivio preprint",
+      "data": "2026-11-30",
+      "doi": "10.64898/2026.11.24.26368670",
+      "url": "https://doi.org/10.64898/2026.11.24.26368670"
+     },
+     {
+      "titolo": "Flexion- and loading-dependent stress redistribution in the knee after partial anterior cruciate ligament injury: a finite element analysis",
+      "dove": "archivio preprint",
+      "data": "2026-11-30",
+      "doi": "10.21203/rs.3.rs-11500772/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11500772/v1"
+     },
      {
       "titolo": "ChondroMap: A Spatially Resolved Framework for Quantifying the Mechanical Exposure Between Cartilage and Bone Surfaces in Knee Osteoarthritis",
       "dove": "archivio preprint",
@@ -1638,20 +1643,6 @@
       "data": "2026-11-18",
       "doi": "10.21203/rs.3.rs-11431622/v1",
       "url": "https://doi.org/10.21203/rs.3.rs-11431622/v1"
-     },
-     {
-      "titolo": "Preoperative Bone Marrow Lesion Severity and Early Quality of Recovery After Medial Unicompartmental Knee Arthroplasty: A Retrospective Cohort Study",
-      "dove": "archivio preprint",
-      "data": "2026-11-18",
-      "doi": "10.21203/rs.3.rs-11470664/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11470664/v1"
-     },
-     {
-      "titolo": "Concordance of GPT-5.6, Gemini 3.6 Flash, DeepSeek-V4, and Doubao-2.1 With the Formal EU-US Meniscus Rehabilitation 2024 Consensus: A Comparative Study at the Q",
-      "dove": "archivio preprint",
-      "data": "2026-11-18",
-      "doi": "10.21203/rs.3.rs-11193068/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11193068/v1"
      }
     ],
     "nota": "preprint NON sottoposti a revisione: si leggono con questo peso, mai citati come prove"
