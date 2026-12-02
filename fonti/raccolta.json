@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-01T19:17:06Z",
+ "generato": "2026-12-02T23:21:11Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
@@ -810,24 +810,6 @@
       "titolo": "High Monocyte Technique With the ACP Max™ PRP System",
       "link": "https://www.youtube.com/watch?v=R-H8l1dJWyg",
       "data": "2026-11-23"
-     },
-     {
-      "canale": "Arthrex",
-      "titolo": "SpeedPearl: SutureCup Offset for Maximizing Subcoracoid Distance in RTSA",
-      "link": "https://www.youtube.com/watch?v=6lmjl3kM12I",
-      "data": "2026-11-18"
-     },
-     {
-      "canale": "Arthrex",
-      "titolo": "Subscapularis Tears: Read Your Own MRI | Dr. Denard",
-      "link": "https://www.youtube.com/shorts/xysS87t6Kc0",
-      "data": "2026-11-18"
-     },
-     {
-      "canale": "DePuy Synthes",
-      "titolo": "DS Sports Center Ep#1: Lower Trapezius Transfer featuring Dr. Bassem Elhassan & Dr. Peter Chalmers",
-      "link": "https://www.youtube.com/watch?v=_lpWbiWYLU8",
-      "data": "2026-11-18"
      }
     ]
    }
@@ -1275,6 +1257,15 @@
     "finestra_giorni": 60,
     "voci": [
      {
+      "pmid": "43120863",
+      "titolo": "Editorial Commentary: Unloader Bracing for Focal Cartilage Lesions Is Supported by Expert Consensus, but Methodological Concerns May Temper Its Validity and Robustness.",
+      "rivista": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "data": "2026 Dec 1",
+      "tipi": [
+       "Editorial"
+      ]
+     },
+     {
       "pmid": "43076012",
       "titolo": "Indications for medial unicompartmental knee arthroplasty (UKA). The 2026 ESSKA-EKA formal consensus. Part 1-Patient history and clinical principles.",
       "rivista": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
@@ -1424,33 +1415,6 @@
        "Journal Article",
        "Systematic Review"
       ]
-     },
-     {
-      "pmid": "42825587",
-      "titolo": "American Academy of Orthopaedic Surgeons Clinical Practice Guideline Summary: Management of Acute Isolated Meniscal Pathology: Erratum.",
-      "rivista": "The Journal of the American Academy of Orthopaedic Surgeons",
-      "data": "2026 Oct 15",
-      "tipi": [
-       "Journal Article"
-      ]
-     },
-     {
-      "pmid": "42825585",
-      "titolo": "AAOS Clinical Practice Guideline Summary: Management of Osteoarthritis of the Knee (Nonarthroplasty), Third Edition: Erratum.",
-      "rivista": "The Journal of the American Academy of Orthopaedic Surgeons",
-      "data": "2026 Oct 15",
-      "tipi": [
-       "Journal Article"
-      ]
-     },
-     {
-      "pmid": "42825584",
-      "titolo": "AAOS Clinical Practice Guideline Summary: Prevention of Total Hip and Knee Arthroplasty Periprosthetic Joint Infection in Patients Undergoing Dental Procedures: Erratum.",
-      "rivista": "The Journal of the American Academy of Orthopaedic Surgeons",
-      "data": "2026 Oct 15",
-      "tipi": [
-       "Journal Article"
-      ]
      }
     ]
    }
@@ -1469,6 +1433,27 @@
    "dati": {
     "finestra_giorni": 30,
     "voci": [
+     {
+      "titolo": "Perioperative Venlafaxine for Postoperative Pain and Opioid Consumption Following Primary Total Knee Arthroplasty: A Randomized Clinical Trial",
+      "dove": "archivio preprint",
+      "data": "2026-11-30",
+      "doi": "10.64898/2026.11.28.26368898",
+      "url": "https://doi.org/10.64898/2026.11.28.26368898"
+     },
+     {
+      "titolo": "Multi-Joint Kinematic and Kinetic Asymmetries Increase with Walking Speed in Adults 1-7 Years Post-Intra-Articular Knee Injury: a Cross-Sectional Study",
+      "dove": "archivio preprint",
+      "data": "2026-12-01",
+      "doi": "10.21203/rs.3.rs-11693880/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11693880/v1"
+     },
+     {
+      "titolo": "Functional Alignment Reduces the need for Constrained Implants as Compared to Mechanical Alignment in Total Knee Arthroplasty for Valgus Deformity. A Propensity",
+      "dove": "archivio preprint",
+      "data": "2026-12-01",
+      "doi": "10.21203/rs.3.rs-11831191/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11831191/v1"
+     },
      {
       "titolo": "Ambulatory Hip and Knee Joint Replacement at Scale in the NHS: A Service Evaluation of the South West Ambulatory Orthopaedic Centre",
       "dove": "archivio preprint",
@@ -1622,27 +1607,6 @@
       "data": "2026-11-20",
       "doi": "10.21203/rs.3.rs-11349608/v1",
       "url": "https://doi.org/10.21203/rs.3.rs-11349608/v1"
-     },
-     {
-      "titolo": "Nutrition during rehabilitation after anterior cruciate ligament injury and reconstruction: perspectives of healthcare professionals and patients",
-      "dove": "archivio preprint",
-      "data": "2026-11-19",
-      "doi": "10.21203/rs.3.rs-10411402/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-10411402/v1"
-     },
-     {
-      "titolo": "Responsiveness and Minimal Clinically Important Differences of Four Patient- Reported Outcome Measures Following Treatment of Knee Articular Cartilage Defects",
-      "dove": "archivio preprint",
-      "data": "2026-11-19",
-      "doi": "10.21203/rs.3.rs-11527839/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11527839/v1"
-     },
-     {
-      "titolo": "Short-term efficacy and safety of bicompartmental versus total knee arthroplasty for medial tibiofemoral and patellofemoral osteoarthritis: a propensity score-m",
-      "dove": "archivio preprint",
-      "data": "2026-11-18",
-      "doi": "10.21203/rs.3.rs-11431622/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11431622/v1"
      }
     ],
     "nota": "preprint NON sottoposti a revisione: si leggono con questo peso, mai citati come prove"
