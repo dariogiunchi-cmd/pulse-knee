@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-03T00:29:11Z",
+ "generato": "2026-12-04T02:31:44Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
@@ -501,7 +501,7 @@
        "nct": "NCT07925099",
        "titolo": "Lateral Femoral Cutaneous Nerve Block (LFCN) in ACL Reconstruction With MacFL-type Lateral Tenodesis",
        "stato": "NOT_YET_RECRUITING",
-       "aggiornato": "2026-11-24",
+       "aggiornato": "2026-12-03",
        "fase": [
         "NA"
        ],
@@ -620,17 +620,6 @@
        "tipo": "INTERVENTIONAL"
       },
       {
-       "nct": "NCT07846709",
-       "titolo": "Bone-Patellar Tendon-Bone Versus Quadriceps Tendon Autograft for Anterior Cruciate Ligament Reconstruction: A Non-Inferiority Trial Regarding Anterior Knee Pain",
-       "stato": "NOT_YET_RECRUITING",
-       "aggiornato": "2026-10-07",
-       "fase": [
-        "NA"
-       ],
-       "n": 150,
-       "tipo": "INTERVENTIONAL"
-      },
-      {
        "nct": "NCT03896464",
        "titolo": "Soft-tissue Quadriceps Autograft ACL-reconstruction in the Skeletally-immature vs. Hamstrings",
        "stato": "RECRUITING",
@@ -639,6 +628,17 @@
         "NA"
        ],
        "n": 352,
+       "tipo": "INTERVENTIONAL"
+      },
+      {
+       "nct": "NCT07846709",
+       "titolo": "Bone-Patellar Tendon-Bone Versus Quadriceps Tendon Autograft for Anterior Cruciate Ligament Reconstruction: A Non-Inferiority Trial Regarding Anterior Knee Pain",
+       "stato": "NOT_YET_RECRUITING",
+       "aggiornato": "2026-10-07",
+       "fase": [
+        "NA"
+       ],
+       "n": 150,
        "tipo": "INTERVENTIONAL"
       },
       {
@@ -1434,7 +1434,56 @@
     "finestra_giorni": 30,
     "voci": [
      {
-      "titolo": "Perioperative Venlafaxine for Postoperative Pain and Opioid Consumption Following Primary Total Knee Arthroplasty: A Randomized Clinical Trial",
+      "titolo": "More internal femoral component rotation with an intramedullary gap-balancing sizer than with measured resection in total knee arthroplasty: a randomised contro",
+      "dove": "archivio preprint",
+      "data": "2026-12-03",
+      "doi": "10.21203/rs.3.rs-11738028/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11738028/v1"
+     },
+     {
+      "titolo": "Comparison of the analgesic efficacy of IPACK block alone and IPACK block combined with genicular nerve block in patients undergoing total knee arthroplasty: a ",
+      "dove": "archivio preprint",
+      "data": "2026-12-03",
+      "doi": "10.21203/rs.3.rs-11730816/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11730816/v1"
+     },
+     {
+      "titolo": "Load sharing between the anterior cruciate and anterolateral ligaments across early knee flexion: a finite element analysis",
+      "dove": "archivio preprint",
+      "data": "2026-12-03",
+      "doi": "10.21203/rs.3.rs-11609235/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11609235/v1"
+     },
+     {
+      "titolo": "Sustained Systemic LPS Exposure Induces Sex-Divergent Immune Responses but Not Knee Joint Degeneration",
+      "dove": "archivio preprint",
+      "data": "2026-12-02",
+      "doi": "10.64898/2026.12.01.770508",
+      "url": "https://doi.org/10.64898/2026.12.01.770508"
+     },
+     {
+      "titolo": "Impact of patella resurfacing on long-term clinical outcomes in total knee arthroplasty with same contemporary design",
+      "dove": "archivio preprint",
+      "data": "2026-12-02",
+      "doi": "10.21203/rs.3.rs-11729539/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11729539/v1"
+     },
+     {
+      "titolo": "Long-Term Infection Eradication, Survivorship, and Functional Outcomes Following Two-Stage Revision Arthroplasty for Periprosthetic Knee Infection: A 22-Year Co",
+      "dove": "archivio preprint",
+      "data": "2026-12-02",
+      "doi": "10.21203/rs.3.rs-11546676/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11546676/v1"
+     },
+     {
+      "titolo": "Development and internal validation of models to predict poor range- of-motion recovery at three months after primary total knee arthroplasty",
+      "dove": "archivio preprint",
+      "data": "2026-12-02",
+      "doi": "10.21203/rs.3.rs-11740946/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11740946/v1"
+     },
+     {
+      "titolo": "Effect of Perioperative Venlafaxine on Postoperative Pain and Opioid Consumption Following Primary Total Knee Arthroplasty: A Randomized Clinical Trial",
       "dove": "archivio preprint",
       "data": "2026-11-30",
       "doi": "10.64898/2026.11.28.26368898",
@@ -1558,55 +1607,6 @@
       "data": "2026-11-24",
       "doi": "10.20944/preprints202611.2413.v1",
       "url": "https://doi.org/10.20944/preprints202611.2413.v1"
-     },
-     {
-      "titolo": "Patient-Aware Self-Supervised Contrastive Learning for Passive Assessment of Patient-Reported Knee Osteoarthritis Pain from Wearable Free-Living Activity Counts",
-      "dove": "archivio preprint",
-      "data": "2026-11-24",
-      "doi": "10.20944/preprints202611.2428.v1",
-      "url": "https://doi.org/10.20944/preprints202611.2428.v1"
-     },
-     {
-      "titolo": "Identification of Knee Osteoarthritis–Related Markers and Development of an Interpretable Random Forest Model Using SHAP",
-      "dove": "archivio preprint",
-      "data": "2026-11-23",
-      "doi": "10.21203/rs.3.rs-11321236/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11321236/v1"
-     },
-     {
-      "titolo": "Rare combination of knee injuries in an eight-year-old boy with spina bifida: A Case Report",
-      "dove": "archivio preprint",
-      "data": "2026-11-23",
-      "doi": "10.21203/rs.3.rs-10361363/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-10361363/v1"
-     },
-     {
-      "titolo": "Design and Nonlinear Force Compensation of an Integrated Knee Distractor for Soft Tissue Balancing in TKA",
-      "dove": "archivio preprint",
-      "data": "2026-11-23",
-      "doi": "10.21203/rs.3.rs-10835825/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-10835825/v1"
-     },
-     {
-      "titolo": "Agreement Between IMU-Based and 2D Video Analysis of Frontal-Plane Knee Alignment Across Different Single-Leg Squat Tasks",
-      "dove": "archivio preprint",
-      "data": "2026-11-20",
-      "doi": "10.20944/preprints202611.2166.v1",
-      "url": "https://doi.org/10.20944/preprints202611.2166.v1"
-     },
-     {
-      "titolo": "Clinical Outcomes of Medial Bicompartmental Knee Arthroplasty Versus Total Knee Arthroplasty for Bicompartmental Knee Osteoarthritis: A Propensity Score-Matched",
-      "dove": "archivio preprint",
-      "data": "2026-11-20",
-      "doi": "10.21203/rs.3.rs-11635622/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11635622/v1"
-     },
-     {
-      "titolo": "A novel semi-quantitative ultrasound scoring method derived from WORMS for assessing cartilage damage in knee osteoarthritis: a cross-sectional study",
-      "dove": "archivio preprint",
-      "data": "2026-11-20",
-      "doi": "10.21203/rs.3.rs-11349608/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11349608/v1"
      }
     ],
     "nota": "preprint NON sottoposti a revisione: si leggono con questo peso, mai citati come prove"
