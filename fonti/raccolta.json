@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-06T10:23:44Z",
+ "generato": "2026-12-07T10:30:43Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
@@ -789,6 +789,12 @@
     "video": [
      {
       "canale": "Arthrex",
+      "titolo": "Knotless Remplissage: Cleating the First Anchor",
+      "link": "https://www.youtube.com/shorts/K9qXoi16XT4",
+      "data": "2026-12-06"
+     },
+     {
+      "canale": "Arthrex",
       "titolo": "Knotless Remplissage: Placing the Divider Cannula",
       "link": "https://www.youtube.com/shorts/iPtlGJbTjp8",
       "data": "2026-12-04"
@@ -816,12 +822,6 @@
       "titolo": "Synergy Power™ System: One Unified System. Every Role Supported",
       "link": "https://www.youtube.com/watch?v=qPYaO0o3G1A",
       "data": "2026-11-30"
-     },
-     {
-      "canale": "Arthrex",
-      "titolo": "High Monocyte Technique With the ACP Max™ PRP System",
-      "link": "https://www.youtube.com/watch?v=R-H8l1dJWyg",
-      "data": "2026-11-23"
      }
     ]
    }
@@ -1417,16 +1417,6 @@
       "tipi": [
        "Journal Article"
       ]
-     },
-     {
-      "pmid": "42840866",
-      "titolo": "Return to Sport Guidelines Following Total Knee Arthroplasty: A Scoping Review.",
-      "rivista": "Physiotherapy Canada. Physiotherapie Canada",
-      "data": "2026 Jun 8",
-      "tipi": [
-       "Journal Article",
-       "Systematic Review"
-      ]
      }
     ]
    }
@@ -1441,188 +1431,8 @@
    }
   },
   "preprint": {
-   "esito": "ok",
-   "dati": {
-    "finestra_giorni": 30,
-    "voci": [
-     {
-      "titolo": "More internal femoral component rotation with an intramedullary gap-balancing sizer than with measured resection in total knee arthroplasty: a randomised contro",
-      "dove": "archivio preprint",
-      "data": "2026-12-03",
-      "doi": "10.21203/rs.3.rs-11738028/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11738028/v1"
-     },
-     {
-      "titolo": "Comparison of the analgesic efficacy of IPACK block alone and IPACK block combined with genicular nerve block in patients undergoing total knee arthroplasty: a ",
-      "dove": "archivio preprint",
-      "data": "2026-12-03",
-      "doi": "10.21203/rs.3.rs-11730816/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11730816/v1"
-     },
-     {
-      "titolo": "Load sharing between the anterior cruciate and anterolateral ligaments across early knee flexion: a finite element analysis",
-      "dove": "archivio preprint",
-      "data": "2026-12-03",
-      "doi": "10.21203/rs.3.rs-11609235/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11609235/v1"
-     },
-     {
-      "titolo": "Sustained Systemic LPS Exposure Induces Sex-Divergent Immune Responses but Not Knee Joint Degeneration",
-      "dove": "archivio preprint",
-      "data": "2026-12-02",
-      "doi": "10.64898/2026.12.01.770508",
-      "url": "https://doi.org/10.64898/2026.12.01.770508"
-     },
-     {
-      "titolo": "Impact of patella resurfacing on long-term clinical outcomes in total knee arthroplasty with same contemporary design",
-      "dove": "archivio preprint",
-      "data": "2026-12-02",
-      "doi": "10.21203/rs.3.rs-11729539/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11729539/v1"
-     },
-     {
-      "titolo": "Long-Term Infection Eradication, Survivorship, and Functional Outcomes Following Two-Stage Revision Arthroplasty for Periprosthetic Knee Infection: A 22-Year Co",
-      "dove": "archivio preprint",
-      "data": "2026-12-02",
-      "doi": "10.21203/rs.3.rs-11546676/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11546676/v1"
-     },
-     {
-      "titolo": "Development and internal validation of models to predict poor range- of-motion recovery at three months after primary total knee arthroplasty",
-      "dove": "archivio preprint",
-      "data": "2026-12-02",
-      "doi": "10.21203/rs.3.rs-11740946/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11740946/v1"
-     },
-     {
-      "titolo": "Effect of Perioperative Venlafaxine on Postoperative Pain and Opioid Consumption Following Primary Total Knee Arthroplasty: A Randomized Clinical Trial",
-      "dove": "archivio preprint",
-      "data": "2026-11-30",
-      "doi": "10.64898/2026.11.28.26368898",
-      "url": "https://doi.org/10.64898/2026.11.28.26368898"
-     },
-     {
-      "titolo": "Multi-Joint Kinematic and Kinetic Asymmetries Increase with Walking Speed in Adults 1-7 Years Post-Intra-Articular Knee Injury: a Cross-Sectional Study",
-      "dove": "archivio preprint",
-      "data": "2026-12-01",
-      "doi": "10.21203/rs.3.rs-11693880/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11693880/v1"
-     },
-     {
-      "titolo": "Functional Alignment Reduces the need for Constrained Implants as Compared to Mechanical Alignment in Total Knee Arthroplasty for Valgus Deformity. A Propensity",
-      "dove": "archivio preprint",
-      "data": "2026-12-01",
-      "doi": "10.21203/rs.3.rs-11831191/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11831191/v1"
-     },
-     {
-      "titolo": "Ambulatory Hip and Knee Joint Replacement at Scale in the NHS: A Service Evaluation of the South West Ambulatory Orthopaedic Centre",
-      "dove": "archivio preprint",
-      "data": "2026-11-30",
-      "doi": "10.64898/2026.11.24.26368670",
-      "url": "https://doi.org/10.64898/2026.11.24.26368670"
-     },
-     {
-      "titolo": "Flexion- and loading-dependent stress redistribution in the knee after partial anterior cruciate ligament injury: a finite element analysis",
-      "dove": "archivio preprint",
-      "data": "2026-11-30",
-      "doi": "10.21203/rs.3.rs-11500772/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11500772/v1"
-     },
-     {
-      "titolo": "ChondroMap: A Spatially Resolved Framework for Quantifying the Mechanical Exposure Between Cartilage and Bone Surfaces in Knee Osteoarthritis",
-      "dove": "archivio preprint",
-      "data": "2026-11-27",
-      "doi": "10.64898/2026.11.25.767888",
-      "url": "https://doi.org/10.64898/2026.11.25.767888"
-     },
-     {
-      "titolo": "Single-Stage 3D-Printed Patient-Specific Instrument–Guided Corrective Osteotomy and Total Knee Arthroplasty for Severe Extra-Articular Deformity with Advanced O",
-      "dove": "archivio preprint",
-      "data": "2026-11-28",
-      "doi": "10.21203/rs.3.rs-11573286/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11573286/v1"
-     },
-     {
-      "titolo": "Comparison of Clinical Outcomes Between Asymmetric Reconstruction and Mechanical Alignment Total Knee Arthroplasty for CPAK Type I Knee Osteoarthritis: A Retros",
-      "dove": "archivio preprint",
-      "data": "2026-11-27",
-      "doi": "10.21203/rs.3.rs-11670529/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11670529/v1"
-     },
-     {
-      "titolo": "High Tibial Osteotomy Versus Total Knee Arthroplasty for Knee Osteoarthritis in Patients Aged 65 Years or Younger: A Propensity Score–Matched Cohort Study at a ",
-      "dove": "archivio preprint",
-      "data": "2026-11-26",
-      "doi": "10.20944/preprints202611.2875.v1",
-      "url": "https://doi.org/10.20944/preprints202611.2875.v1"
-     },
-     {
-      "titolo": "Opioid-Sparing Outcomes of Intraoperative Open-Field Adductor Canal Injection Combined with Intravenous Dexamethasone in Total Knee Arthroplasty: A Retrospectiv",
-      "dove": "archivio preprint",
-      "data": "2026-11-26",
-      "doi": "10.21203/rs.3.rs-11340324/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11340324/v1"
-     },
-     {
-      "titolo": "Group B Streptococcus (Streptococcus agalactiae) bacteremia following arthroscopic anterior cruciate ligament reconstruction: a case report",
-      "dove": "archivio preprint",
-      "data": "2026-11-25",
-      "doi": "10.21203/rs.3.rs-11500687/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11500687/v1"
-     },
-     {
-      "titolo": "Effects of Fatigue and Cognitive Load on Knee Kinematics and Mechanical Loading During Backhand Forecourt Lunges in Highly Trained Male Badminton Players",
-      "dove": "archivio preprint",
-      "data": "2026-11-25",
-      "doi": "10.21203/rs.3.rs-11427502/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11427502/v1"
-     },
-     {
-      "titolo": "Beyond BMI: Predictive Accuracy of Novel Anthropometric Indices for Knee Osteoarthritis and Popliteal Intima–Media Thickness",
-      "dove": "archivio preprint",
-      "data": "2026-11-25",
-      "doi": "10.21203/rs.3.rs-11494937/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11494937/v1"
-     },
-     {
-      "titolo": "Tendon graft reconstruction and transtibial rip-stop repair achieve higher ultimate failure loads than cross-tag rip-stop repair for complete medial meniscus po",
-      "dove": "archivio preprint",
-      "data": "2026-11-25",
-      "doi": "10.21203/rs.3.rs-11585840/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11585840/v1"
-     },
-     {
-      "titolo": "Real-time visualization of spatial muscle activity using augmented reality improves endurance during dynamic knee extensions",
-      "dove": "archivio preprint",
-      "data": "2026-11-24",
-      "doi": "10.64898/2026.11.11.765967",
-      "url": "https://doi.org/10.64898/2026.11.11.765967"
-     },
-     {
-      "titolo": "Unifying Mechanics and Surgery for Analytical Total Knee Arthroplasty",
-      "dove": "archivio preprint",
-      "data": "2026-11-24",
-      "doi": "10.21203/rs.3.rs-11697362/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11697362/v1"
-     },
-     {
-      "titolo": "Impact of GLP-1 Receptor Agonists on Postoperative Complications and Long-Term Outcomes in Total Knee Arthroplasty: A Retrospective Cohort Study Stratified by B",
-      "dove": "archivio preprint",
-      "data": "2026-11-24",
-      "doi": "10.21203/rs.3.rs-11714866/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11714866/v1"
-     },
-     {
-      "titolo": "Third-Space Optimisation (3SO) in Total Knee Arthroplasty: A Narrative Review and Proposed Framework for Integrating the Patellofemoral Joint into Alignment Pla",
-      "dove": "archivio preprint",
-      "data": "2026-11-24",
-      "doi": "10.20944/preprints202611.2413.v1",
-      "url": "https://doi.org/10.20944/preprints202611.2413.v1"
-     }
-    ],
-    "nota": "preprint NON sottoposti a revisione: si leggono con questo peso, mai citati come prove"
-   }
+   "esito": "non risposto: HTTPError HTTP Error 502: Bad Gateway",
+   "dati": null
   }
  }
 }
