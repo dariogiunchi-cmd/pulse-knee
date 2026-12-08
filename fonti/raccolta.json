@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-07T11:33:44Z",
+ "generato": "2026-12-08T12:21:05Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
@@ -125,7 +125,7 @@
      },
      {
       "recalling_firm": "DEPUY (IRELAND)",
-      "product_description": "Depuy Synthes, ATTUNE Revision Hinge Knee Hinge Housing Components with the below product descriptions and Part Codes.\n\n1. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN B; Part Number: 151730010. \n\n2. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN C; Part Number: 151730012. \n\n3. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN D; Part Number: 151730014. \n\n4. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN E; Part Number: 151730016. \n\n5. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN F; Part Number: 151730018. \n\n6. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN G; Part Number: 151730020. \n\n7. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN H; Part Number: 151730022. \n\n8. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN I; Part Number: 151730024. \n\n9. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN J; Part Number: 151730026. \n\n10. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN K; Part Number: 151730028. \n\n11. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN L; Part Number: 151730030. \n\n12. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN M; Part Number: 151730032. \n\n13. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN N; Part Number: 151730034. \n\n14. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN P; Part Number: 151730038. \n\n15. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN Q; Part Number: 151730040. \n\n16. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN R; Part Number: 151730042. \n\n17. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN S; Part Number: 151730044. \n\n18. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN T; Part Number: 151730046. \n\n19. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN U; Part Number: 151730048. \n\n20. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN V; Part Number: 151730050. \n\n21. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN W; Part Number: 151730052. \n\n22. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN X; Part Number: 151730036.",
+      "product_description": "Depuy Synthes, ATTUNE Revision Hinge Knee Hinge Housing Components with the below product descriptions and Part Codes.\r\n\r\n1. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN B; Part Number: 151730010. \r\n\r\n2. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN C; Part Number: 151730012. \r\n\r\n3. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN D; Part Number: 151730014. \r\n\r\n4. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN E; Part Number: 151730016. \r\n\r\n5. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN F; Part Number: 151730018. \r\n\r\n6. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN G; Part Number: 151730020. \r\n\r\n7. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN H; Part Number: 151730022. \r\n\r\n8. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN I; Part Number: 151730024. \r\n\r\n9. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN J; Part Number: 151730026. \r\n\r\n10. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN K; Part Number: 151730028. \r\n\r\n11. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN L; Part Number: 151730030. \r\n\r\n12. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN M; Part Number: 151730032. \r\n\r\n13. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN N; Part Number: 151730034. \r\n\r\n14. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN P; Part Number: 151730038. \r\n\r\n15. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN Q; Part Number: 151730040. \r\n\r\n16. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN R; Part Number: 151730042. \r\n\r\n17. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN S; Part Number: 151730044. \r\n\r\n18. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN T; Part Number: 151730046. \r\n\r\n19. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN U; Part Number: 151730048. \r\n\r\n20. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN V; Part Number: 151730050. \r\n\r\n21. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN W; Part Number: 151730052. \r\n\r\n22. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN X; Part Number: 151730036.",
       "reason_for_recall": "The external sterile packaging was found adhered to the internal sterile packaging, potentially compromising sterility.",
       "root_cause_description": "Under Investigation by firm",
       "event_date_initiated": "2026-05-19",
@@ -134,7 +134,7 @@
      },
      {
       "recalling_firm": "DEPUY (IRELAND)",
-      "product_description": "Depuy Synthes, ATTUNE Revision Hinge Knee Hinge Insert Components with the below product descriptions and Part Codes.\n\n1. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 4 10mm B; Part Number: 151730410. \n\n2. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 4 12mm B; Part Number: 151730412. \n\n3. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 4 14mm B; Part Number: 151730414. \n\n4. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 4 16mm B; Part Number: 151730416. \n\n5. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 4 18mm B; Part Number: 151730418. \n\n6. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 4 20mm B; Part Number: 151730420. \n\n7. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 4 22mm B; Part Number: 151730422. \n\n8. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 4 24mm B; Part Number: 151730424. \n\n9. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 4 26mm B; Part Number: 151730426. \n\n10. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 4 8mm B; Part Number: 151730408. \n\n11. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 5 10mm C; Part Number: 151730510. \n\n12. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 5 12mm C; Part Number: 151730512. \n\n13. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 5 14mm C; Part Number: 151730514. \n\n14. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 5 16mm C; Part Number: 151730516. \n\n15. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 5 18mm C; Part Number: 151730518. \n\n16. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 5 20mm C; Part Number: 151730520. \n\n17. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 5 22mm C; Part Number: 151730522. \n\n18. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 5 24mm C; Part Number: 151730524. \n\n19. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 5 26mm C; Part Number: 151730526. \n\n20. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 5 8mm C; Part Number: 151730508. \n\n21. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 7 10mm E; Part Number: 151730710. \n\n22. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 7 12mm E; Part Number: 151730712. \n\n23. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 7 14mm E; Part Number: 151730714. \n\n24. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 7 16mm E; Part Number: 151730716. \n\n25. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 7 18mm E; Part Number: 151730718. \n\n26. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 7 20mm E; Part Number: 151730720. \n\n27. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 7 22mm E; Part Number: 151730722. \n\n28. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 7 24mm E; Part Number: 151730724. \n\n29. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 7 26mm E; Part Number: 151730726. \n\n30. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 7 8mm E; Part Number: 151730708. \n\n31. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 8 10mm W; Part Number: 151730810. \n\n32. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 8 12mm W; Part Number: 151730812. \n\n33. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 8 14mm W; Part Number: 151730814. \n\n34. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 8 16mm W; Part Number: 151730816. \n\n35. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 8 18mm W; Part Number: 151730818. \n\n36. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 8 20mm W; Part Number: 151730820. \n\n37. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 8 22mm W; Part Number: 151730822. \n\n38. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 8 8mm F; Part Number: 151730808. \n\n39. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 8 24mm W; Part Number: 151730824. \n\n40. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 8 26mm W; Part Number: 151730826.",
+      "product_description": "Depuy Synthes, ATTUNE Revision Hinge Knee Hinge Insert Components with the below product descriptions and Part Codes.\r\n\r\n1. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 4 10mm B; Part Number: 151730410. \r\n\r\n2. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 4 12mm B; Part Number: 151730412. \r\n\r\n3. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 4 14mm B; Part Number: 151730414. \r\n\r\n4. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 4 16mm B; Part Number: 151730416. \r\n\r\n5. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 4 18mm B; Part Number: 151730418. \r\n\r\n6. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 4 20mm B; Part Number: 151730420. \r\n\r\n7. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 4 22mm B; Part Number: 151730422. \r\n\r\n8. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 4 24mm B; Part Number: 151730424. \r\n\r\n9. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 4 26mm B; Part Number: 151730426. \r\n\r\n10. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 4 8mm B; Part Number: 151730408. \r\n\r\n11. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 5 10mm C; Part Number: 151730510. \r\n\r\n12. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 5 12mm C; Part Number: 151730512. \r\n\r\n13. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 5 14mm C; Part Number: 151730514. \r\n\r\n14. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 5 16mm C; Part Number: 151730516. \r\n\r\n15. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 5 18mm C; Part Number: 151730518. \r\n\r\n16. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 5 20mm C; Part Number: 151730520. \r\n\r\n17. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 5 22mm C; Part Number: 151730522. \r\n\r\n18. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 5 24mm C; Part Number: 151730524. \r\n\r\n19. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 5 26mm C; Part Number: 151730526. \r\n\r\n20. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 5 8mm C; Part Number: 151730508. \r\n\r\n21. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 7 10mm E; Part Number: 151730710. \r\n\r\n22. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 7 12mm E; Part Number: 151730712. \r\n\r\n23. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 7 14mm E; Part Number: 151730714. \r\n\r\n24. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 7 16mm E; Part Number: 151730716. \r\n\r\n25. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 7 18mm E; Part Number: 151730718. \r\n\r\n26. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 7 20mm E; Part Number: 151730720. \r\n\r\n27. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 7 22mm E; Part Number: 151730722. \r\n\r\n28. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 7 24mm E; Part Number: 151730724. \r\n\r\n29. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 7 26mm E; Part Number: 151730726. \r\n\r\n30. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 7 8mm E; Part Number: 151730708. \r\n\r\n31. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 8 10mm W; Part Number: 151730810. \r\n\r\n32. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 8 12mm W; Part Number: 151730812. \r\n\r\n33. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 8 14mm W; Part Number: 151730814. \r\n\r\n34. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 8 16mm W; Part Number: 151730816. \r\n\r\n35. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 8 18mm W; Part Number: 151730818. \r\n\r\n36. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 8 20mm W; Part Number: 151730820. \r\n\r\n37. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 8 22mm W; Part Number: 151730822. \r\n\r\n38. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 8 8mm F; Part Number: 151730808. \r\n\r\n39. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 8 24mm W; Part Number: 151730824. \r\n\r\n40. ATTUNE KNEE SYSTEM REVISION HINGE INSERT 8 26mm W; Part Number: 151730826.",
       "reason_for_recall": "The external sterile packaging was found adhered to the internal sterile packaging, potentially compromising sterility.",
       "root_cause_description": "Under Investigation by firm",
       "event_date_initiated": "2026-05-19",
@@ -143,6 +143,15 @@
      }
     ],
     "enforcement": [
+     {
+      "recall_number": "Z-0522-2027",
+      "recalling_firm": "DePuy Orthopaedics, Inc.",
+      "product_description": "ATTUNE FEMORAL CRUCIATE RETAINING NARROW SIZE 5N RIGHT CEMENTED  Femoral Implant  ATTUNE CR FEM RT SZ 5 NAR CEM  Product number 150400225.  Knee prosthesis component.",
+      "reason_for_recall": "Size 4 implants incorrectly labeled as Size 5N on the outer boxes. If the issue is detected prior to implantation, it may result in a minor surgical delay. Implantation of an oversized device may lead to bone damage, loosening, or poor joint mechanics.",
+      "report_date": "20261202",
+      "classification": "Class II",
+      "sorvegliata": true
+     },
      {
       "recall_number": "Z-0356-2027",
       "recalling_firm": "CORIN MEDICAL, LTD.",
@@ -268,15 +277,6 @@
       "report_date": "20260722",
       "classification": "Class II",
       "sorvegliata": true
-     },
-     {
-      "recall_number": "Z-2716-2026",
-      "recalling_firm": "Think Surgical, Inc.",
-      "product_description": "TMINI Femur Tracking Array REF 109003  UDI-DI code: M9461090030    TMINI Tibia Tracking Array REF 109004  UDI-DI code: M9461090040    TMINI Miniature Robotic System is indicated as a stereotaxic instrumentation system for total knee replacement (TKA) surgery. It is to assist the surgeon by providing software-defined spatial boundaries for orientation and reference information to identifiable anatomical structures for the accurate placement of knee implant components",
-      "reason_for_recall": "Due to manufacturing/design issue where the knob on the tracking array may loosen causing potential misalignment of the array.",
-      "report_date": "20260715",
-      "classification": "Class II",
-      "sorvegliata": false
      }
     ]
    }
@@ -620,17 +620,6 @@
        "tipo": "INTERVENTIONAL"
       },
       {
-       "nct": "NCT07846709",
-       "titolo": "Bone-Patellar Tendon-Bone Versus Quadriceps Tendon Autograft for Anterior Cruciate Ligament Reconstruction: A Non-Inferiority Trial Regarding Anterior Knee Pain",
-       "stato": "NOT_YET_RECRUITING",
-       "aggiornato": "2026-10-07",
-       "fase": [
-        "NA"
-       ],
-       "n": 150,
-       "tipo": "INTERVENTIONAL"
-      },
-      {
        "nct": "NCT03896464",
        "titolo": "Soft-tissue Quadriceps Autograft ACL-reconstruction in the Skeletally-immature vs. Hamstrings",
        "stato": "RECRUITING",
@@ -639,6 +628,17 @@
         "NA"
        ],
        "n": 352,
+       "tipo": "INTERVENTIONAL"
+      },
+      {
+       "nct": "NCT07846709",
+       "titolo": "Bone-Patellar Tendon-Bone Versus Quadriceps Tendon Autograft for Anterior Cruciate Ligament Reconstruction: A Non-Inferiority Trial Regarding Anterior Knee Pain",
+       "stato": "NOT_YET_RECRUITING",
+       "aggiornato": "2026-10-07",
+       "fase": [
+        "NA"
+       ],
+       "n": 150,
        "tipo": "INTERVENTIONAL"
       },
       {
@@ -770,19 +770,29 @@
    "dati": {
     "doi_citati_controllati": 684,
     "colpiti": [],
-    "nel_perimetro": [],
-    "tipi_falliti": [
+    "nel_perimetro": [
      {
       "tipo": "withdrawal",
-      "errore": "TimeoutError The read operation timed out"
+      "avviso": "10.1016/j.jor.2019.02.032",
+      "bersaglio": [
+       "10.1016/j.jor.2019.02.032"
+      ],
+      "titolo": "Withdrawn: Aspirin for venous thromboembolism prophylaxis after hip or knee arthroplasty: An updated meta-analysis of randomized controlled trials"
      }
-    ]
+    ],
+    "tipi_falliti": []
    }
   },
   "youtube": {
    "esito": "ok",
    "dati": {
     "video": [
+     {
+      "canale": "Arthrex",
+      "titolo": "All-Inside, All-Arthroscopic Meniscal Allograft Transplantation",
+      "link": "https://www.youtube.com/watch?v=DDgW5ZeP1a4",
+      "data": "2026-12-07"
+     },
      {
       "canale": "Arthrex",
       "titolo": "Knotless Remplissage: Cleating the First Anchor",
@@ -1432,6 +1442,13 @@
     "finestra_giorni": 30,
     "voci": [
      {
+      "titolo": "Central Pattern Generator-Based Adaptive Control for Slip Detection and Balance Recovery in a Knee Exoskeleton",
+      "dove": "archivio preprint",
+      "data": "2026-12-07",
+      "doi": "10.21203/rs.3.rs-11623154/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11623154/v1"
+     },
+     {
       "titolo": "More internal femoral component rotation with an intramedullary gap-balancing sizer than with measured resection in total knee arthroplasty: a randomised contro",
       "dove": "archivio preprint",
       "data": "2026-12-03",
@@ -1598,13 +1615,6 @@
       "data": "2026-11-24",
       "doi": "10.21203/rs.3.rs-11714866/v1",
       "url": "https://doi.org/10.21203/rs.3.rs-11714866/v1"
-     },
-     {
-      "titolo": "Third-Space Optimisation (3SO) in Total Knee Arthroplasty: A Narrative Review and Proposed Framework for Integrating the Patellofemoral Joint into Alignment Pla",
-      "dove": "archivio preprint",
-      "data": "2026-11-24",
-      "doi": "10.20944/preprints202611.2413.v1",
-      "url": "https://doi.org/10.20944/preprints202611.2413.v1"
      }
     ],
     "nota": "preprint NON sottoposti a revisione: si leggono con questo peso, mai citati come prove"
