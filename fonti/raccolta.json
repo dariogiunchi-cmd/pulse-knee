@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-08T13:13:30Z",
+ "generato": "2026-12-09T13:36:38Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
@@ -1400,26 +1400,6 @@
       "titolo": "UEFA consensus guidelines on anterior cruciate ligament (ACL) injury in women's football - Part Two: rehabilitation, return to play, and players' perceptions.",
       "rivista": "Science & medicine in football",
       "data": "2026 Oct 14",
-      "tipi": [
-       "Journal Article"
-      ]
-     },
-     {
-      "pmid": "42853098",
-      "titolo": "Validation of the European Bone & Joint Infection Society recommendations for debridement, antibiotics, and implant retention in hip and knee periprosthetic joint infection : a stu",
-      "rivista": "The bone & joint journal",
-      "data": "2026 Oct 1",
-      "tipi": [
-       "Journal Article",
-       "Multicenter Study",
-       "Validation Study"
-      ]
-     },
-     {
-      "pmid": "42852545",
-      "titolo": "Developing a new CT-based bone defect classification in revision knee arthroplasty : a Delphi consensus study.",
-      "rivista": "Bone & joint open",
-      "data": "2026 Oct 7",
       "tipi": [
        "Journal Article"
       ]
