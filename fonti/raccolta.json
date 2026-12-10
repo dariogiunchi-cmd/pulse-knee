@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-09T14:52:32Z",
+ "generato": "2026-12-10T15:57:59Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
@@ -1422,6 +1422,34 @@
     "finestra_giorni": 30,
     "voci": [
      {
+      "titolo": "Five Wearable Inertial Measurement Units Estimate Cumulative Internal Knee Load in Early Knee Osteoarthritis in Real Time",
+      "dove": "archivio preprint",
+      "data": "2026-12-09",
+      "doi": "10.64898/2026.12.09.26369822",
+      "url": "https://doi.org/10.64898/2026.12.09.26369822"
+     },
+     {
+      "titolo": "Functional Improvement Following Gradually Escalated Hydrogen-Oxygen Nanobubble Therapy in a Bedridden Patient with Diabetes Mellitus Complicated by Septic Knee",
+      "dove": "archivio preprint",
+      "data": "2026-12-09",
+      "doi": "10.21203/rs.3.rs-12021961/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-12021961/v1"
+     },
+     {
+      "titolo": "Landmark-Based Geometry Versus Frozen Foundation-Model Features for Classifying Insall–Salvati–Derived Patellar Height Categories on Lateral Knee Radiographs: A",
+      "dove": "archivio preprint",
+      "data": "2026-12-09",
+      "doi": "10.21203/rs.3.rs-11888458/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11888458/v1"
+     },
+     {
+      "titolo": "Early Biochemical Response to Low-Dose Radiotherapy in Knee Osteoarthritis: Dynamics of CTX-II, COMP, and MMP-3",
+      "dove": "archivio preprint",
+      "data": "2026-12-09",
+      "doi": "10.20944/preprints202612.0921.v1",
+      "url": "https://doi.org/10.20944/preprints202612.0921.v1"
+     },
+     {
       "titolo": "Central Pattern Generator-Based Adaptive Control for Slip Detection and Balance Recovery in a Knee Exoskeleton",
       "dove": "archivio preprint",
       "data": "2026-12-07",
@@ -1567,34 +1595,6 @@
       "data": "2026-11-25",
       "doi": "10.21203/rs.3.rs-11494937/v1",
       "url": "https://doi.org/10.21203/rs.3.rs-11494937/v1"
-     },
-     {
-      "titolo": "Tendon graft reconstruction and transtibial rip-stop repair achieve higher ultimate failure loads than cross-tag rip-stop repair for complete medial meniscus po",
-      "dove": "archivio preprint",
-      "data": "2026-11-25",
-      "doi": "10.21203/rs.3.rs-11585840/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11585840/v1"
-     },
-     {
-      "titolo": "Real-time visualization of spatial muscle activity using augmented reality improves endurance during dynamic knee extensions",
-      "dove": "archivio preprint",
-      "data": "2026-11-24",
-      "doi": "10.64898/2026.11.11.765967",
-      "url": "https://doi.org/10.64898/2026.11.11.765967"
-     },
-     {
-      "titolo": "Unifying Mechanics and Surgery for Analytical Total Knee Arthroplasty",
-      "dove": "archivio preprint",
-      "data": "2026-11-24",
-      "doi": "10.21203/rs.3.rs-11697362/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11697362/v1"
-     },
-     {
-      "titolo": "Impact of GLP-1 Receptor Agonists on Postoperative Complications and Long-Term Outcomes in Total Knee Arthroplasty: A Retrospective Cohort Study Stratified by B",
-      "dove": "archivio preprint",
-      "data": "2026-11-24",
-      "doi": "10.21203/rs.3.rs-11714866/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11714866/v1"
      }
     ],
     "nota": "preprint NON sottoposti a revisione: si leggono con questo peso, mai citati come prove"
