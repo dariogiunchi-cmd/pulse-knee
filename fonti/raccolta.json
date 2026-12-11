@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-11T17:07:31Z",
+ "generato": "2026-12-11T18:11:14Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
@@ -791,6 +791,12 @@
       "canale": "Arthrex",
       "titolo": "Knotless Remplissage: Two Anchors Through One Cannula",
       "link": "https://www.youtube.com/shorts/msZDJx6CN94",
+      "data": "2026-12-11"
+     },
+     {
+      "canale": "Stryker",
+      "titolo": "MIPS Forceps Interview with Dr. Sivakumar",
+      "link": "https://www.youtube.com/watch?v=oHyk-gJtHBg",
       "data": "2026-12-11"
      },
      {
