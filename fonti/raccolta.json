@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-11T18:11:14Z",
+ "generato": "2026-12-12T16:03:47Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
@@ -1334,6 +1334,15 @@
    "dati": {
     "finestra_giorni": 60,
     "voci": [
+     {
+      "pmid": "43171073",
+      "titolo": "A cross-sectional survey identifying the treatment strategies and vignette-based concordance with nonpharmacological clinical practice guidelines for knee osteoarthritis among phys",
+      "rivista": "Journal of back and musculoskeletal rehabilitation",
+      "data": "2026 Dec 11",
+      "tipi": [
+       "Journal Article"
+      ]
+     },
      {
       "pmid": "43120863",
       "titolo": "Editorial Commentary: Unloader Bracing for Focal Cartilage Lesions Is Supported by Expert Consensus, but Methodological Concerns May Temper Its Validity and Robustness.",
