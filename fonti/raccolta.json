@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-12T16:03:47Z",
+ "generato": "2026-12-12T16:54:34Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
@@ -1486,8 +1486,188 @@
    }
   },
   "preprint": {
-   "esito": "non risposto: TimeoutError The read operation timed out",
-   "dati": null
+   "esito": "ok",
+   "dati": {
+    "finestra_giorni": 30,
+    "voci": [
+     {
+      "titolo": "Assessment and Physiotherapy Management of a Patient with Chronic Low Back Pain and Bilateral Knee Osteoarthritis: A Single Case Report",
+      "dove": "archivio preprint",
+      "data": "2026-12-11",
+      "doi": "10.21203/rs.3.rs-12054000/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-12054000/v1"
+     },
+     {
+      "titolo": "Comparison of acute biomechanical responses to valgus control strategies and differential learning during landing in female athletes with dynamic knee valgus",
+      "dove": "archivio preprint",
+      "data": "2026-12-10",
+      "doi": "10.21203/rs.3.rs-11733088/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11733088/v1"
+     },
+     {
+      "titolo": "Short-term outcomes of modified double-bundle anterior cruciate ligament reconstruction with anterolateral ligament reconstruction and internal brace augmentati",
+      "dove": "archivio preprint",
+      "data": "2026-12-10",
+      "doi": "10.21203/rs.3.rs-11943865/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11943865/v1"
+     },
+     {
+      "titolo": "Five Wearable Inertial Measurement Units Estimate Cumulative Internal Knee Load in Early Knee Osteoarthritis in Real Time",
+      "dove": "archivio preprint",
+      "data": "2026-12-09",
+      "doi": "10.64898/2026.12.09.26369822",
+      "url": "https://doi.org/10.64898/2026.12.09.26369822"
+     },
+     {
+      "titolo": "Functional Improvement Following Gradually Escalated Hydrogen-Oxygen Nanobubble Therapy in a Bedridden Patient with Diabetes Mellitus Complicated by Septic Knee",
+      "dove": "archivio preprint",
+      "data": "2026-12-09",
+      "doi": "10.21203/rs.3.rs-12021961/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-12021961/v1"
+     },
+     {
+      "titolo": "Landmark-Based Geometry Versus Frozen Foundation-Model Features for Classifying Insall–Salvati–Derived Patellar Height Categories on Lateral Knee Radiographs: A",
+      "dove": "archivio preprint",
+      "data": "2026-12-09",
+      "doi": "10.21203/rs.3.rs-11888458/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11888458/v1"
+     },
+     {
+      "titolo": "Early Biochemical Response to Low-Dose Radiotherapy in Knee Osteoarthritis: Dynamics of CTX-II, COMP, and MMP-3",
+      "dove": "archivio preprint",
+      "data": "2026-12-09",
+      "doi": "10.20944/preprints202612.0921.v1",
+      "url": "https://doi.org/10.20944/preprints202612.0921.v1"
+     },
+     {
+      "titolo": "Central Pattern Generator-Based Adaptive Control for Slip Detection and Balance Recovery in a Knee Exoskeleton",
+      "dove": "archivio preprint",
+      "data": "2026-12-07",
+      "doi": "10.21203/rs.3.rs-11623154/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11623154/v1"
+     },
+     {
+      "titolo": "More internal femoral component rotation with an intramedullary gap-balancing sizer than with measured resection in total knee arthroplasty: a randomised contro",
+      "dove": "archivio preprint",
+      "data": "2026-12-03",
+      "doi": "10.21203/rs.3.rs-11738028/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11738028/v1"
+     },
+     {
+      "titolo": "Comparison of the analgesic efficacy of IPACK block alone and IPACK block combined with genicular nerve block in patients undergoing total knee arthroplasty: a ",
+      "dove": "archivio preprint",
+      "data": "2026-12-03",
+      "doi": "10.21203/rs.3.rs-11730816/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11730816/v1"
+     },
+     {
+      "titolo": "Load sharing between the anterior cruciate and anterolateral ligaments across early knee flexion: a finite element analysis",
+      "dove": "archivio preprint",
+      "data": "2026-12-03",
+      "doi": "10.21203/rs.3.rs-11609235/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11609235/v1"
+     },
+     {
+      "titolo": "Sustained Systemic LPS Exposure Induces Sex-Divergent Immune Responses but Not Knee Joint Degeneration",
+      "dove": "archivio preprint",
+      "data": "2026-12-02",
+      "doi": "10.64898/2026.12.01.770508",
+      "url": "https://doi.org/10.64898/2026.12.01.770508"
+     },
+     {
+      "titolo": "Impact of patella resurfacing on long-term clinical outcomes in total knee arthroplasty with same contemporary design",
+      "dove": "archivio preprint",
+      "data": "2026-12-02",
+      "doi": "10.21203/rs.3.rs-11729539/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11729539/v1"
+     },
+     {
+      "titolo": "Long-Term Infection Eradication, Survivorship, and Functional Outcomes Following Two-Stage Revision Arthroplasty for Periprosthetic Knee Infection: A 22-Year Co",
+      "dove": "archivio preprint",
+      "data": "2026-12-02",
+      "doi": "10.21203/rs.3.rs-11546676/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11546676/v1"
+     },
+     {
+      "titolo": "Development and internal validation of models to predict poor range- of-motion recovery at three months after primary total knee arthroplasty",
+      "dove": "archivio preprint",
+      "data": "2026-12-02",
+      "doi": "10.21203/rs.3.rs-11740946/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11740946/v1"
+     },
+     {
+      "titolo": "Effect of Perioperative Venlafaxine on Postoperative Pain and Opioid Consumption Following Primary Total Knee Arthroplasty: A Randomized Clinical Trial",
+      "dove": "archivio preprint",
+      "data": "2026-11-30",
+      "doi": "10.64898/2026.11.28.26368898",
+      "url": "https://doi.org/10.64898/2026.11.28.26368898"
+     },
+     {
+      "titolo": "Multi-Joint Kinematic and Kinetic Asymmetries Increase with Walking Speed in Adults 1-7 Years Post-Intra-Articular Knee Injury: a Cross-Sectional Study",
+      "dove": "archivio preprint",
+      "data": "2026-12-01",
+      "doi": "10.21203/rs.3.rs-11693880/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11693880/v1"
+     },
+     {
+      "titolo": "Functional Alignment Reduces the need for Constrained Implants as Compared to Mechanical Alignment in Total Knee Arthroplasty for Valgus Deformity. A Propensity",
+      "dove": "archivio preprint",
+      "data": "2026-12-01",
+      "doi": "10.21203/rs.3.rs-11831191/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11831191/v1"
+     },
+     {
+      "titolo": "Ambulatory Hip and Knee Joint Replacement at Scale in the NHS: A Service Evaluation of the South West Ambulatory Orthopaedic Centre",
+      "dove": "archivio preprint",
+      "data": "2026-11-30",
+      "doi": "10.64898/2026.11.24.26368670",
+      "url": "https://doi.org/10.64898/2026.11.24.26368670"
+     },
+     {
+      "titolo": "Flexion- and loading-dependent stress redistribution in the knee after partial anterior cruciate ligament injury: a finite element analysis",
+      "dove": "archivio preprint",
+      "data": "2026-11-30",
+      "doi": "10.21203/rs.3.rs-11500772/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11500772/v1"
+     },
+     {
+      "titolo": "ChondroMap: A Spatially Resolved Framework for Quantifying the Mechanical Exposure Between Cartilage and Bone Surfaces in Knee Osteoarthritis",
+      "dove": "archivio preprint",
+      "data": "2026-11-27",
+      "doi": "10.64898/2026.11.25.767888",
+      "url": "https://doi.org/10.64898/2026.11.25.767888"
+     },
+     {
+      "titolo": "Single-Stage 3D-Printed Patient-Specific Instrument–Guided Corrective Osteotomy and Total Knee Arthroplasty for Severe Extra-Articular Deformity with Advanced O",
+      "dove": "archivio preprint",
+      "data": "2026-11-28",
+      "doi": "10.21203/rs.3.rs-11573286/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11573286/v1"
+     },
+     {
+      "titolo": "Comparison of Clinical Outcomes Between Asymmetric Reconstruction and Mechanical Alignment Total Knee Arthroplasty for CPAK Type I Knee Osteoarthritis: A Retros",
+      "dove": "archivio preprint",
+      "data": "2026-11-27",
+      "doi": "10.21203/rs.3.rs-11670529/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11670529/v1"
+     },
+     {
+      "titolo": "High Tibial Osteotomy Versus Total Knee Arthroplasty for Knee Osteoarthritis in Patients Aged 65 Years or Younger: A Propensity Score–Matched Cohort Study at a ",
+      "dove": "archivio preprint",
+      "data": "2026-11-26",
+      "doi": "10.20944/preprints202611.2875.v1",
+      "url": "https://doi.org/10.20944/preprints202611.2875.v1"
+     },
+     {
+      "titolo": "Opioid-Sparing Outcomes of Intraoperative Open-Field Adductor Canal Injection Combined with Intravenous Dexamethasone in Total Knee Arthroplasty: A Retrospectiv",
+      "dove": "archivio preprint",
+      "data": "2026-11-26",
+      "doi": "10.21203/rs.3.rs-11340324/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11340324/v1"
+     }
+    ],
+    "nota": "preprint NON sottoposti a revisione: si leggono con questo peso, mai citati come prove"
+   }
   }
  }
 }
