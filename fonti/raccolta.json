@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-13T15:59:09Z",
+ "generato": "2026-12-14T16:20:46Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
@@ -589,8 +589,8 @@
       {
        "nct": "NCT07081815",
        "titolo": "JOCOAT Safety and Tolerability Clinical Trial GLAD-04",
-       "stato": "RECRUITING",
-       "aggiornato": "2026-11-18",
+       "stato": "ACTIVE_NOT_RECRUITING",
+       "aggiornato": "2026-12-14",
        "fase": [
         "NA"
        ],
@@ -620,17 +620,6 @@
        "tipo": "INTERVENTIONAL"
       },
       {
-       "nct": "NCT03896464",
-       "titolo": "Soft-tissue Quadriceps Autograft ACL-reconstruction in the Skeletally-immature vs. Hamstrings",
-       "stato": "RECRUITING",
-       "aggiornato": "2026-10-07",
-       "fase": [
-        "NA"
-       ],
-       "n": 352,
-       "tipo": "INTERVENTIONAL"
-      },
-      {
        "nct": "NCT07846709",
        "titolo": "Bone-Patellar Tendon-Bone Versus Quadriceps Tendon Autograft for Anterior Cruciate Ligament Reconstruction: A Non-Inferiority Trial Regarding Anterior Knee Pain",
        "stato": "NOT_YET_RECRUITING",
@@ -639,6 +628,17 @@
         "NA"
        ],
        "n": 150,
+       "tipo": "INTERVENTIONAL"
+      },
+      {
+       "nct": "NCT03896464",
+       "titolo": "Soft-tissue Quadriceps Autograft ACL-reconstruction in the Skeletally-immature vs. Hamstrings",
+       "stato": "RECRUITING",
+       "aggiornato": "2026-10-07",
+       "fase": [
+        "NA"
+       ],
+       "n": 352,
        "tipo": "INTERVENTIONAL"
       },
       {
@@ -789,6 +789,48 @@
     "video": [
      {
       "canale": "Arthrex",
+      "titolo": "Revision for Instability After Extreme Weight Loss Using the Univers Revers™ Total Shoulder System",
+      "link": "https://www.youtube.com/watch?v=pOY2I-Yrdgk",
+      "data": "2026-12-14"
+     },
+     {
+      "canale": "Stryker",
+      "titolo": "MIS Forceps interview with Dr. Youssef and Dr. Sivakumar",
+      "link": "https://www.youtube.com/watch?v=xsqTqcsyWRI",
+      "data": "2026-12-14"
+     },
+     {
+      "canale": "Smith+Nephew",
+      "titolo": "Periprosthetic Fractures in Hip Arthoplasty: What the New Data Tells Us",
+      "link": "https://www.youtube.com/watch?v=eu8vdbLV3DY",
+      "data": "2026-12-14"
+     },
+     {
+      "canale": "Smith+Nephew",
+      "titolo": "Podcast: The changing landscape in Total Hip Arthroplasty (Part 2/2)",
+      "link": "https://www.youtube.com/watch?v=m2y9r6VBNQs",
+      "data": "2026-12-14"
+     },
+     {
+      "canale": "Smith+Nephew",
+      "titolo": "Podcast: The changing landscape in Total Hip Arthroplasty (Part 1/2)",
+      "link": "https://www.youtube.com/watch?v=_gf5dnOq1z8",
+      "data": "2026-12-14"
+     },
+     {
+      "canale": "Smith+Nephew",
+      "titolo": "Podcast: Optimising functional outcomes - Pushing the boundaries of hip replacement surgeries",
+      "link": "https://www.youtube.com/watch?v=a8es_pVS9qU",
+      "data": "2026-12-14"
+     },
+     {
+      "canale": "Smith+Nephew",
+      "titolo": "Podcast:Managing revision risk and dislocation-The role of enabling technology and surgical approach",
+      "link": "https://www.youtube.com/watch?v=yR5gZWc92lc",
+      "data": "2026-12-14"
+     },
+     {
+      "canale": "Arthrex",
       "titolo": "Knotless Remplissage: Interlocking the Anchors",
       "link": "https://www.youtube.com/shorts/dz_I37kLPi8",
       "data": "2026-12-13"
@@ -842,18 +884,6 @@
       "data": "2026-12-11"
      },
      {
-      "canale": "Smith+Nephew",
-      "titolo": "CATALYSTEM™ Primary Hip System.Designer surgeon insights:Overview into CATALYSTEM System tray design",
-      "link": "https://www.youtube.com/watch?v=QGNLoOxyK2w",
-      "data": "2026-12-11"
-     },
-     {
-      "canale": "Smith+Nephew",
-      "titolo": "Reducing Revision for Infection: A Bespoke NJR Analysis of OXINIUM™ with Prof. Edward T. Davis",
-      "link": "https://www.youtube.com/watch?v=EoXb-adCuMg",
-      "data": "2026-12-11"
-     },
-     {
       "canale": "Arthrex",
       "titolo": "All-Inside, All-Arthroscopic Meniscal Allograft Transplantation",
       "link": "https://www.youtube.com/watch?v=DDgW5ZeP1a4",
@@ -882,18 +912,6 @@
       "titolo": "Dr. Sanders' Zip experience",
       "link": "https://www.youtube.com/watch?v=4F7eKgPNyiQ",
       "data": "2026-12-01"
-     },
-     {
-      "canale": "Arthrex",
-      "titolo": "SpeedPearl: Using a Scope Holder for Stable Visualization During Percutaneous Pars Repair",
-      "link": "https://www.youtube.com/shorts/ZV-uq7hOjLo",
-      "data": "2026-11-30"
-     },
-     {
-      "canale": "Arthrex",
-      "titolo": "Synergy Power™ System: One Unified System. Every Role Supported",
-      "link": "https://www.youtube.com/watch?v=qPYaO0o3G1A",
-      "data": "2026-11-30"
      }
     ]
    }
