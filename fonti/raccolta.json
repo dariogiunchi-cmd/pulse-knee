@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-20T07:04:45Z",
+ "generato": "2026-12-20T08:11:19Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
@@ -792,8 +792,149 @@
    }
   },
   "youtube": {
-   "esito": "non risposto: HTTPError HTTP Error 503: Service Unavailable",
-   "dati": null
+   "esito": "ok",
+   "dati": {
+    "video": [
+     {
+      "canale": "Arthrex",
+      "titolo": "Final Tensioning a Knotless Remplissage",
+      "link": "https://www.youtube.com/shorts/Cn35aq8gpCE",
+      "data": "2026-12-18"
+     },
+     {
+      "canale": "Arthrex",
+      "titolo": "Syndesmosis TightRope® PRO Implant Surgical Technique Animation",
+      "link": "https://www.youtube.com/watch?v=kzcgIVh_LuM",
+      "data": "2026-12-16"
+     },
+     {
+      "canale": "Stryker",
+      "titolo": "Rhinitis anesthesia protocol video",
+      "link": "https://www.youtube.com/watch?v=210rtJsPhoc",
+      "data": "2026-12-16"
+     },
+     {
+      "canale": "Stryker",
+      "titolo": "Suzetrigine clinical review and coverage",
+      "link": "https://www.youtube.com/watch?v=438sqNsXtBc",
+      "data": "2026-12-16"
+     },
+     {
+      "canale": "Stryker",
+      "titolo": "Suzetrigine testimonial",
+      "link": "https://www.youtube.com/watch?v=2iBkBN6fUcE",
+      "data": "2026-12-16"
+     },
+     {
+      "canale": "Arthrex",
+      "titolo": "ContourLock™ HTO Plate With Patient-Specific Guide",
+      "link": "https://www.youtube.com/watch?v=-R84ND6npkA",
+      "data": "2026-12-15"
+     },
+     {
+      "canale": "Smith+Nephew",
+      "titolo": "Ortho Case Insight Series | Complex Tibia Fracture Management with TRIGEN™ MAX Tibia Nailing System",
+      "link": "https://www.youtube.com/watch?v=kSP-D7G702g",
+      "data": "2026-12-15"
+     },
+     {
+      "canale": "Smith+Nephew",
+      "titolo": "Thinking About DAA? How to Implement it Safely and Confidently",
+      "link": "https://www.youtube.com/watch?v=GaTl1TQnvR0",
+      "data": "2026-12-15"
+     },
+     {
+      "canale": "Arthrex",
+      "titolo": "Revision for Instability After Extreme Weight Loss Using the Univers Revers™ Total Shoulder System",
+      "link": "https://www.youtube.com/watch?v=pOY2I-Yrdgk",
+      "data": "2026-12-14"
+     },
+     {
+      "canale": "Stryker",
+      "titolo": "MIS Forceps interview with Dr. Youssef and Dr. Sivakumar",
+      "link": "https://www.youtube.com/watch?v=xsqTqcsyWRI",
+      "data": "2026-12-14"
+     },
+     {
+      "canale": "Smith+Nephew",
+      "titolo": "Periprosthetic Fractures in Hip Arthoplasty: What the New Data Tells Us",
+      "link": "https://www.youtube.com/watch?v=eu8vdbLV3DY",
+      "data": "2026-12-14"
+     },
+     {
+      "canale": "Smith+Nephew",
+      "titolo": "Podcast: The changing landscape in Total Hip Arthroplasty (Part 2/2)",
+      "link": "https://www.youtube.com/watch?v=m2y9r6VBNQs",
+      "data": "2026-12-14"
+     },
+     {
+      "canale": "Smith+Nephew",
+      "titolo": "Podcast: The changing landscape in Total Hip Arthroplasty (Part 1/2)",
+      "link": "https://www.youtube.com/watch?v=_gf5dnOq1z8",
+      "data": "2026-12-14"
+     },
+     {
+      "canale": "Smith+Nephew",
+      "titolo": "Podcast: Optimising functional outcomes - Pushing the boundaries of hip replacement surgeries",
+      "link": "https://www.youtube.com/watch?v=a8es_pVS9qU",
+      "data": "2026-12-14"
+     },
+     {
+      "canale": "Smith+Nephew",
+      "titolo": "Podcast:Managing revision risk and dislocation-The role of enabling technology and surgical approach",
+      "link": "https://www.youtube.com/watch?v=yR5gZWc92lc",
+      "data": "2026-12-14"
+     },
+     {
+      "canale": "Arthrex",
+      "titolo": "Knotless Remplissage: Interlocking the Anchors",
+      "link": "https://www.youtube.com/shorts/dz_I37kLPi8",
+      "data": "2026-12-13"
+     },
+     {
+      "canale": "Arthrex",
+      "titolo": "Knotless Remplissage: Two Anchors Through One Cannula",
+      "link": "https://www.youtube.com/shorts/msZDJx6CN94",
+      "data": "2026-12-11"
+     },
+     {
+      "canale": "Stryker",
+      "titolo": "MIPS Forceps Interview with Dr. Sivakumar",
+      "link": "https://www.youtube.com/watch?v=oHyk-gJtHBg",
+      "data": "2026-12-11"
+     },
+     {
+      "canale": "Stryker",
+      "titolo": "MIS Forceps interview with Dr. Youssef",
+      "link": "https://www.youtube.com/watch?v=ObiCaVghfCM",
+      "data": "2026-12-11"
+     },
+     {
+      "canale": "Smith+Nephew",
+      "titolo": "POLARSTEM™ Hip System 1 Million implantations: Evidence Highlights Reel",
+      "link": "https://www.youtube.com/watch?v=zjWdmBK6QVg",
+      "data": "2026-12-11"
+     },
+     {
+      "canale": "Smith+Nephew",
+      "titolo": "DAA surgical workflow: Live procedural demo with Dr George Haidukewych, USA. Featuring CATALYSTEM™",
+      "link": "https://www.youtube.com/watch?v=TTbxK3nGlR8",
+      "data": "2026-12-11"
+     },
+     {
+      "canale": "Smith+Nephew",
+      "titolo": "CATALYSTEM™ Primary Hip System. Designer Surgeon Insights: Stem design highlights",
+      "link": "https://www.youtube.com/watch?v=bXg1mXkpYAA",
+      "data": "2026-12-11"
+     },
+     {
+      "canale": "Arthrex",
+      "titolo": "All-Inside, All-Arthroscopic Meniscal Allograft Transplantation",
+      "link": "https://www.youtube.com/watch?v=DDgW5ZeP1a4",
+      "data": "2026-12-07"
+     }
+    ]
+   }
   },
   "destino": {
    "esito": "ok",
@@ -1118,9 +1259,7 @@
       "43002334",
       "43130861"
      ],
-     "nuovi": [
-      "43130861"
-     ]
+     "nuovi": []
     },
     {
      "pmid": "42668741",
