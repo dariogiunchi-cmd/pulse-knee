@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-19T07:55:29Z",
+ "generato": "2026-12-20T07:04:45Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
@@ -1115,9 +1115,12 @@
      "titolo": "Journal of Robotic Surgery — Revisione critica narrativa sulla protesi di ginocchio robot-assistita: accuratez",
      "citanti": [
       "42999758",
-      "43002334"
+      "43002334",
+      "43130861"
      ],
-     "nuovi": []
+     "nuovi": [
+      "43130861"
+     ]
     },
     {
      "pmid": "42668741",
@@ -1237,6 +1240,16 @@
    "dati": {
     "finestra_giorni": 60,
     "voci": [
+     {
+      "pmid": "43212639",
+      "titolo": "2025 Recommendations of the Brazilian society of Rheumatology for the non-pharmacological treatment of knee osteoarthritis.",
+      "rivista": "Advances in rheumatology (London, England)",
+      "data": "2026 Sep 25",
+      "tipi": [
+       "Journal Article",
+       "Review"
+      ]
+     },
      {
       "pmid": "43206698",
       "titolo": "Revision and Salvage Management of Failed Osteochondral Lesions of the Talus: Proceedings of the International Consensus Meetings on Cartilage Repair of the Ankle.",
@@ -1374,188 +1387,8 @@
    }
   },
   "preprint": {
-   "esito": "ok",
-   "dati": {
-    "finestra_giorni": 30,
-    "voci": [
-     {
-      "titolo": "Patellofemoral Joint Stress and Neuromuscular Control During Forward Lunge Landing Under Fatigued Conditions",
-      "dove": "archivio preprint",
-      "data": "2026-12-18",
-      "doi": "10.21203/rs.3.rs-11716587/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11716587/v1"
-     },
-     {
-      "titolo": "Comprehensive Dose-Dependent Intra-Articular and Systemic Characterization of MIA-Induced Knee Osteoarthritis in New Zealand White Rabbits",
-      "dove": "archivio preprint",
-      "data": "2026-12-17",
-      "doi": "10.20944/preprints202612.1941.v1",
-      "url": "https://doi.org/10.20944/preprints202612.1941.v1"
-     },
-     {
-      "titolo": "Meniscus elevation measurement of volumes in microplates: accuracy and precision",
-      "dove": "archivio preprint",
-      "data": "2026-12-15",
-      "doi": "10.64898/2026.12.09.772654",
-      "url": "https://doi.org/10.64898/2026.12.09.772654"
-     },
-     {
-      "titolo": "Divergent Abdominal Subcutaneous Adipose Tissue Inflammatory Signatures Across Knee Osteoarthritis Pain States: The Study of Muscle, Mobility and Aging (SOMMA)",
-      "dove": "archivio preprint",
-      "data": "2026-12-16",
-      "doi": "10.64898/2026.12.14.773999",
-      "url": "https://doi.org/10.64898/2026.12.14.773999"
-     },
-     {
-      "titolo": "Correlating Synovial Fluid PGE2, NGF, and CGRP Concentrations With Patient-Reported Outcomes After Total Knee Arthroplasty",
-      "dove": "archivio preprint",
-      "data": "2026-12-15",
-      "doi": "10.64898/2026.12.14.26370450",
-      "url": "https://doi.org/10.64898/2026.12.14.26370450"
-     },
-     {
-      "titolo": "Finegoldia magna knee infection after posterior cruciate ligament reconstruction identified by next-generation sequencing: a case report and literature review",
-      "dove": "archivio preprint",
-      "data": "2026-12-15",
-      "doi": "10.21203/rs.3.rs-11960690/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11960690/v1"
-     },
-     {
-      "titolo": "Perivascular Synovial Fibroblast Phenotypes Correlate with Postoperative Recovery in Knee Osteoarthritis",
-      "dove": "archivio preprint",
-      "data": "2026-12-15",
-      "doi": "10.21203/rs.3.rs-11815892/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11815892/v1"
-     },
-     {
-      "titolo": "The Perivascular Fascia Hypothesis of Osteoarthritis: A Testable Model in the Medial Knee",
-      "dove": "archivio preprint",
-      "data": "2026-12-14",
-      "doi": "10.20944/preprints202612.1422.v1",
-      "url": "https://doi.org/10.20944/preprints202612.1422.v1"
-     },
-     {
-      "titolo": "Endpoint hierarchy in cell- and gene-based regenerative therapies for knee osteoarthritis: a translational analysis of the DMOAD portfolio",
-      "dove": "archivio preprint",
-      "data": "2026-12-14",
-      "doi": "10.21203/rs.3.rs-11502786/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11502786/v1"
-     },
-     {
-      "titolo": "Interactions of strength and mobility characteristics and their association with knee pain in male volleyball athletes",
-      "dove": "archivio preprint",
-      "data": "2026-12-12",
-      "doi": "10.21203/rs.3.rs-10850400/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-10850400/v1"
-     },
-     {
-      "titolo": "Assessment and Physiotherapy Management of a Patient with Chronic Low Back Pain and Bilateral Knee Osteoarthritis: A Single Case Report",
-      "dove": "archivio preprint",
-      "data": "2026-12-11",
-      "doi": "10.21203/rs.3.rs-12054000/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-12054000/v1"
-     },
-     {
-      "titolo": "Comparison of acute biomechanical responses to valgus control strategies and differential learning during landing in female athletes with dynamic knee valgus",
-      "dove": "archivio preprint",
-      "data": "2026-12-10",
-      "doi": "10.21203/rs.3.rs-11733088/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11733088/v1"
-     },
-     {
-      "titolo": "Short-term outcomes of modified double-bundle anterior cruciate ligament reconstruction with anterolateral ligament reconstruction and internal brace augmentati",
-      "dove": "archivio preprint",
-      "data": "2026-12-10",
-      "doi": "10.21203/rs.3.rs-11943865/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11943865/v1"
-     },
-     {
-      "titolo": "Five Wearable Inertial Measurement Units Estimate Cumulative Internal Knee Load in Early Knee Osteoarthritis in Real Time",
-      "dove": "archivio preprint",
-      "data": "2026-12-09",
-      "doi": "10.64898/2026.12.09.26369822",
-      "url": "https://doi.org/10.64898/2026.12.09.26369822"
-     },
-     {
-      "titolo": "Functional Improvement Following Gradually Escalated Hydrogen-Oxygen Nanobubble Therapy in a Bedridden Patient with Diabetes Mellitus Complicated by Septic Knee",
-      "dove": "archivio preprint",
-      "data": "2026-12-09",
-      "doi": "10.21203/rs.3.rs-12021961/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-12021961/v1"
-     },
-     {
-      "titolo": "Landmark-Based Geometry Versus Frozen Foundation-Model Features for Classifying Insall–Salvati–Derived Patellar Height Categories on Lateral Knee Radiographs: A",
-      "dove": "archivio preprint",
-      "data": "2026-12-09",
-      "doi": "10.21203/rs.3.rs-11888458/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11888458/v1"
-     },
-     {
-      "titolo": "Early Biochemical Response to Low-Dose Radiotherapy in Knee Osteoarthritis: Dynamics of CTX-II, COMP, and MMP-3",
-      "dove": "archivio preprint",
-      "data": "2026-12-09",
-      "doi": "10.20944/preprints202612.0921.v1",
-      "url": "https://doi.org/10.20944/preprints202612.0921.v1"
-     },
-     {
-      "titolo": "Central Pattern Generator-Based Adaptive Control for Slip Detection and Balance Recovery in a Knee Exoskeleton",
-      "dove": "archivio preprint",
-      "data": "2026-12-07",
-      "doi": "10.21203/rs.3.rs-11623154/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11623154/v1"
-     },
-     {
-      "titolo": "More internal femoral component rotation with an intramedullary gap-balancing sizer than with measured resection in total knee arthroplasty: a randomised contro",
-      "dove": "archivio preprint",
-      "data": "2026-12-03",
-      "doi": "10.21203/rs.3.rs-11738028/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11738028/v1"
-     },
-     {
-      "titolo": "Comparison of the analgesic efficacy of IPACK block alone and IPACK block combined with genicular nerve block in patients undergoing total knee arthroplasty: a ",
-      "dove": "archivio preprint",
-      "data": "2026-12-03",
-      "doi": "10.21203/rs.3.rs-11730816/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11730816/v1"
-     },
-     {
-      "titolo": "Load sharing between the anterior cruciate and anterolateral ligaments across early knee flexion: a finite element analysis",
-      "dove": "archivio preprint",
-      "data": "2026-12-03",
-      "doi": "10.21203/rs.3.rs-11609235/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11609235/v1"
-     },
-     {
-      "titolo": "Sustained Systemic LPS Exposure Induces Sex-Divergent Immune Responses but Not Knee Joint Degeneration",
-      "dove": "archivio preprint",
-      "data": "2026-12-02",
-      "doi": "10.64898/2026.12.01.770508",
-      "url": "https://doi.org/10.64898/2026.12.01.770508"
-     },
-     {
-      "titolo": "Impact of patella resurfacing on long-term clinical outcomes in total knee arthroplasty with same contemporary design",
-      "dove": "archivio preprint",
-      "data": "2026-12-02",
-      "doi": "10.21203/rs.3.rs-11729539/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11729539/v1"
-     },
-     {
-      "titolo": "Long-Term Infection Eradication, Survivorship, and Functional Outcomes Following Two-Stage Revision Arthroplasty for Periprosthetic Knee Infection: A 22-Year Co",
-      "dove": "archivio preprint",
-      "data": "2026-12-02",
-      "doi": "10.21203/rs.3.rs-11546676/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11546676/v1"
-     },
-     {
-      "titolo": "Development and internal validation of models to predict poor range- of-motion recovery at three months after primary total knee arthroplasty",
-      "dove": "archivio preprint",
-      "data": "2026-12-02",
-      "doi": "10.21203/rs.3.rs-11740946/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11740946/v1"
-     }
-    ],
-    "nota": "preprint NON sottoposti a revisione: si leggono con questo peso, mai citati come prove"
-   }
+   "esito": "non risposto: TimeoutError The read operation timed out",
+   "dati": null
   }
  }
 }
