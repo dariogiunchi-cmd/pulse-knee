@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-22T08:54:42Z",
+ "generato": "2026-12-23T07:50:09Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
@@ -620,17 +620,6 @@
        "tipo": "INTERVENTIONAL"
       },
       {
-       "nct": "NCT03896464",
-       "titolo": "Soft-tissue Quadriceps Autograft ACL-reconstruction in the Skeletally-immature vs. Hamstrings",
-       "stato": "RECRUITING",
-       "aggiornato": "2026-10-07",
-       "fase": [
-        "NA"
-       ],
-       "n": 352,
-       "tipo": "INTERVENTIONAL"
-      },
-      {
        "nct": "NCT07846709",
        "titolo": "Bone-Patellar Tendon-Bone Versus Quadriceps Tendon Autograft for Anterior Cruciate Ligament Reconstruction: A Non-Inferiority Trial Regarding Anterior Knee Pain",
        "stato": "NOT_YET_RECRUITING",
@@ -639,6 +628,17 @@
         "NA"
        ],
        "n": 150,
+       "tipo": "INTERVENTIONAL"
+      },
+      {
+       "nct": "NCT03896464",
+       "titolo": "Soft-tissue Quadriceps Autograft ACL-reconstruction in the Skeletally-immature vs. Hamstrings",
+       "stato": "RECRUITING",
+       "aggiornato": "2026-10-07",
+       "fase": [
+        "NA"
+       ],
+       "n": 352,
        "tipo": "INTERVENTIONAL"
       },
       {
@@ -772,14 +772,6 @@
     "colpiti": [],
     "nel_perimetro": [
      {
-      "tipo": "retraction",
-      "avviso": "10.1016/j.heliyon.2023.e23084",
-      "bersaglio": [
-       "10.1016/j.heliyon.2023.e23084"
-      ],
-      "titolo": "RETRACTED: Tetraclinis articulata (Vahl) Mast. essential oil as a promising source of bioactive compounds with antimicrobial, antioxidant, anti-inflammatory and"
-     },
-     {
       "tipo": "withdrawal",
       "avviso": "10.1016/j.jor.2019.02.032",
       "bersaglio": [
@@ -792,161 +784,8 @@
    }
   },
   "youtube": {
-   "esito": "ok",
-   "dati": {
-    "video": [
-     {
-      "canale": "Arthrex",
-      "titolo": "Osteochondral Fixation in the Patella Using the ChondralTak™ Technique",
-      "link": "https://www.youtube.com/watch?v=48izXQvytlQ",
-      "data": "2026-12-21"
-     },
-     {
-      "canale": "DePuy Synthes",
-      "titolo": "How VELYS Robotics Helped Cassandra Get Back in the Classroom",
-      "link": "https://www.youtube.com/watch?v=mdaQYR1WIUA",
-      "data": "2026-12-21"
-     },
-     {
-      "canale": "DePuy Synthes",
-      "titolo": "VELYS Robotic-Assisted Knee Replacement Patient Education",
-      "link": "https://www.youtube.com/watch?v=L6NNvv_RYDY",
-      "data": "2026-12-21"
-     },
-     {
-      "canale": "Arthrex",
-      "titolo": "Final Tensioning a Knotless Remplissage",
-      "link": "https://www.youtube.com/shorts/Cn35aq8gpCE",
-      "data": "2026-12-18"
-     },
-     {
-      "canale": "Arthrex",
-      "titolo": "Syndesmosis TightRope® PRO Implant Surgical Technique Animation",
-      "link": "https://www.youtube.com/watch?v=kzcgIVh_LuM",
-      "data": "2026-12-16"
-     },
-     {
-      "canale": "Stryker",
-      "titolo": "Rhinitis anesthesia protocol video",
-      "link": "https://www.youtube.com/watch?v=210rtJsPhoc",
-      "data": "2026-12-16"
-     },
-     {
-      "canale": "Stryker",
-      "titolo": "Suzetrigine clinical review and coverage",
-      "link": "https://www.youtube.com/watch?v=438sqNsXtBc",
-      "data": "2026-12-16"
-     },
-     {
-      "canale": "Stryker",
-      "titolo": "Suzetrigine testimonial",
-      "link": "https://www.youtube.com/watch?v=2iBkBN6fUcE",
-      "data": "2026-12-16"
-     },
-     {
-      "canale": "Arthrex",
-      "titolo": "ContourLock™ HTO Plate With Patient-Specific Guide",
-      "link": "https://www.youtube.com/watch?v=-R84ND6npkA",
-      "data": "2026-12-15"
-     },
-     {
-      "canale": "Smith+Nephew",
-      "titolo": "Ortho Case Insight Series | Complex Tibia Fracture Management with TRIGEN™ MAX Tibia Nailing System",
-      "link": "https://www.youtube.com/watch?v=kSP-D7G702g",
-      "data": "2026-12-15"
-     },
-     {
-      "canale": "Smith+Nephew",
-      "titolo": "Thinking About DAA? How to Implement it Safely and Confidently",
-      "link": "https://www.youtube.com/watch?v=GaTl1TQnvR0",
-      "data": "2026-12-15"
-     },
-     {
-      "canale": "Arthrex",
-      "titolo": "Revision for Instability After Extreme Weight Loss Using the Univers Revers™ Total Shoulder System",
-      "link": "https://www.youtube.com/watch?v=pOY2I-Yrdgk",
-      "data": "2026-12-14"
-     },
-     {
-      "canale": "Stryker",
-      "titolo": "MIS Forceps interview with Dr. Youssef and Dr. Sivakumar",
-      "link": "https://www.youtube.com/watch?v=xsqTqcsyWRI",
-      "data": "2026-12-14"
-     },
-     {
-      "canale": "Smith+Nephew",
-      "titolo": "Periprosthetic Fractures in Hip Arthoplasty: What the New Data Tells Us",
-      "link": "https://www.youtube.com/watch?v=eu8vdbLV3DY",
-      "data": "2026-12-14"
-     },
-     {
-      "canale": "Smith+Nephew",
-      "titolo": "Podcast: The changing landscape in Total Hip Arthroplasty (Part 2/2)",
-      "link": "https://www.youtube.com/watch?v=m2y9r6VBNQs",
-      "data": "2026-12-14"
-     },
-     {
-      "canale": "Smith+Nephew",
-      "titolo": "Podcast: The changing landscape in Total Hip Arthroplasty (Part 1/2)",
-      "link": "https://www.youtube.com/watch?v=_gf5dnOq1z8",
-      "data": "2026-12-14"
-     },
-     {
-      "canale": "Smith+Nephew",
-      "titolo": "Podcast: Optimising functional outcomes - Pushing the boundaries of hip replacement surgeries",
-      "link": "https://www.youtube.com/watch?v=a8es_pVS9qU",
-      "data": "2026-12-14"
-     },
-     {
-      "canale": "Smith+Nephew",
-      "titolo": "Podcast:Managing revision risk and dislocation-The role of enabling technology and surgical approach",
-      "link": "https://www.youtube.com/watch?v=yR5gZWc92lc",
-      "data": "2026-12-14"
-     },
-     {
-      "canale": "Arthrex",
-      "titolo": "Knotless Remplissage: Interlocking the Anchors",
-      "link": "https://www.youtube.com/shorts/dz_I37kLPi8",
-      "data": "2026-12-13"
-     },
-     {
-      "canale": "Arthrex",
-      "titolo": "Knotless Remplissage: Two Anchors Through One Cannula",
-      "link": "https://www.youtube.com/shorts/msZDJx6CN94",
-      "data": "2026-12-11"
-     },
-     {
-      "canale": "Stryker",
-      "titolo": "MIPS Forceps Interview with Dr. Sivakumar",
-      "link": "https://www.youtube.com/watch?v=oHyk-gJtHBg",
-      "data": "2026-12-11"
-     },
-     {
-      "canale": "Stryker",
-      "titolo": "MIS Forceps interview with Dr. Youssef",
-      "link": "https://www.youtube.com/watch?v=ObiCaVghfCM",
-      "data": "2026-12-11"
-     },
-     {
-      "canale": "Smith+Nephew",
-      "titolo": "POLARSTEM™ Hip System 1 Million implantations: Evidence Highlights Reel",
-      "link": "https://www.youtube.com/watch?v=zjWdmBK6QVg",
-      "data": "2026-12-11"
-     },
-     {
-      "canale": "Smith+Nephew",
-      "titolo": "DAA surgical workflow: Live procedural demo with Dr George Haidukewych, USA. Featuring CATALYSTEM™",
-      "link": "https://www.youtube.com/watch?v=TTbxK3nGlR8",
-      "data": "2026-12-11"
-     },
-     {
-      "canale": "Smith+Nephew",
-      "titolo": "CATALYSTEM™ Primary Hip System. Designer Surgeon Insights: Stem design highlights",
-      "link": "https://www.youtube.com/watch?v=bXg1mXkpYAA",
-      "data": "2026-12-11"
-     }
-    ]
-   }
+   "esito": "non risposto: HTTPError HTTP Error 503: Service Unavailable",
+   "dati": null
   },
   "destino": {
    "esito": "ok",
@@ -1086,8 +925,12 @@
     {
      "pmid": "42815981",
      "titolo": "BMJ — Emulazione di trial su registro nazionale (National Joint Registry di Inghilterra, Galles, Irlanda del N",
-     "citanti": [],
-     "nuovi": []
+     "citanti": [
+      "43149813"
+     ],
+     "nuovi": [
+      "43149813"
+     ]
     },
     {
      "pmid": "42809375",
@@ -1172,8 +1015,12 @@
     {
      "pmid": "42735864",
      "titolo": "The Journal of Arthroplasty — Coorte retrospettiva monocentrica, 623 pazienti (124 impianto su misura, 499 di ",
-     "citanti": [],
-     "nuovi": []
+     "citanti": [
+      "42400863"
+     ],
+     "nuovi": [
+      "42400863"
+     ]
     },
     {
      "pmid": "42735046",
@@ -1342,9 +1189,12 @@
       "42828722",
       "42939037",
       "43001212",
-      "43145504"
+      "43145504",
+      "43149813"
      ],
-     "nuovi": []
+     "nuovi": [
+      "43149813"
+     ]
     },
     {
      "pmid": "42545819",
@@ -1555,6 +1405,62 @@
     "finestra_giorni": 30,
     "voci": [
      {
+      "titolo": "Arthroscopic and longitudinal MRI findings of the anterior cruciate ligament (ACL) in the ACL-injured knee—case series from the prospective NACOX cohort",
+      "dove": "archivio preprint",
+      "data": "2026-12-22",
+      "doi": "10.21203/rs.3.rs-11117846/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11117846/v1"
+     },
+     {
+      "titolo": "The Wikidata Knee Replacement Ecosphere: A Clinician Curated, Openly Licensed Knowledge Graph Dataset of Knee Arthroplasty and Its Scholarly Literature",
+      "dove": "archivio preprint",
+      "data": "2026-12-22",
+      "doi": "10.20944/preprints202608.1650.v2",
+      "url": "https://doi.org/10.20944/preprints202608.1650.v2"
+     },
+     {
+      "titolo": "MRI-based morphometric characteristics associated with isolated medial meniscus posterior root tears: a retrospective case–control study",
+      "dove": "archivio preprint",
+      "data": "2026-12-21",
+      "doi": "10.21203/rs.3.rs-11875366/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11875366/v1"
+     },
+     {
+      "titolo": "Associations Between Early Patient-Reported Recovery Following Sequential Total Hip and Knee Arthroplasty: Same-Joint and Cross-Joint Analyses",
+      "dove": "archivio preprint",
+      "data": "2026-12-21",
+      "doi": "10.21203/rs.3.rs-11802158/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11802158/v1"
+     },
+     {
+      "titolo": "The clinical and imaging effectiveness of intra-articular injection of Autologous Apheresis Platelet-Rich Plasma for the treatment of knee osteoarthritis: a ret",
+      "dove": "archivio preprint",
+      "data": "2026-12-21",
+      "doi": "10.21203/rs.3.rs-11862247/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11862247/v1"
+     },
+     {
+      "titolo": "Early Patellofemoral Radiographic Changes After Mobile- Bearing Medial Unicompartmental Knee Arthroplasty With or Without Patelloplasty: A Retrospective Cohort ",
+      "dove": "archivio preprint",
+      "data": "2026-12-21",
+      "doi": "10.21203/rs.3.rs-11981498/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11981498/v1"
+     },
+     {
+      "titolo": "Preoperative bone morphology does not predict coronal ligament asymmetry in robotic-assisted total knee arthroplasty: the CLAK classification",
+      "dove": "archivio preprint",
+      "data": "2026-12-21",
+      "doi": "10.21203/rs.3.rs-12011777/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-12011777/v1"
+     },
+     {
+      "titolo": "Morphometry of the anterior cruciate ligament footprints and the anterolateral ligament: a cadaveric study of 30 embalmed knees from South India",
+      "dove": "archivio preprint",
+      "data": "2026-12-21",
+      "doi": "10.21203/rs.3.rs-12083053/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-12083053/v1"
+     },
+     {
       "titolo": "Customized focal knee resurfacing for femoral chondral lesions: 10-year patient experiences and clinical outcomes",
       "dove": "archivio preprint",
       "data": "2026-12-20",
@@ -1672,62 +1578,6 @@
       "data": "2026-12-09",
       "doi": "10.21203/rs.3.rs-12021961/v1",
       "url": "https://doi.org/10.21203/rs.3.rs-12021961/v1"
-     },
-     {
-      "titolo": "Landmark-Based Geometry Versus Frozen Foundation-Model Features for Classifying Insall–Salvati–Derived Patellar Height Categories on Lateral Knee Radiographs: A",
-      "dove": "archivio preprint",
-      "data": "2026-12-09",
-      "doi": "10.21203/rs.3.rs-11888458/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11888458/v1"
-     },
-     {
-      "titolo": "Early Biochemical Response to Low-Dose Radiotherapy in Knee Osteoarthritis: Dynamics of CTX-II, COMP, and MMP-3",
-      "dove": "archivio preprint",
-      "data": "2026-12-09",
-      "doi": "10.20944/preprints202612.0921.v1",
-      "url": "https://doi.org/10.20944/preprints202612.0921.v1"
-     },
-     {
-      "titolo": "Central Pattern Generator-Based Adaptive Control for Slip Detection and Balance Recovery in a Knee Exoskeleton",
-      "dove": "archivio preprint",
-      "data": "2026-12-07",
-      "doi": "10.21203/rs.3.rs-11623154/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11623154/v1"
-     },
-     {
-      "titolo": "More internal femoral component rotation with an intramedullary gap-balancing sizer than with measured resection in total knee arthroplasty: a randomised contro",
-      "dove": "archivio preprint",
-      "data": "2026-12-03",
-      "doi": "10.21203/rs.3.rs-11738028/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11738028/v1"
-     },
-     {
-      "titolo": "Comparison of the analgesic efficacy of IPACK block alone and IPACK block combined with genicular nerve block in patients undergoing total knee arthroplasty: a ",
-      "dove": "archivio preprint",
-      "data": "2026-12-03",
-      "doi": "10.21203/rs.3.rs-11730816/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11730816/v1"
-     },
-     {
-      "titolo": "Load sharing between the anterior cruciate and anterolateral ligaments across early knee flexion: a finite element analysis",
-      "dove": "archivio preprint",
-      "data": "2026-12-03",
-      "doi": "10.21203/rs.3.rs-11609235/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11609235/v1"
-     },
-     {
-      "titolo": "Sustained Systemic LPS Exposure Induces Sex-Divergent Immune Responses but Not Knee Joint Degeneration",
-      "dove": "archivio preprint",
-      "data": "2026-12-02",
-      "doi": "10.64898/2026.12.01.770508",
-      "url": "https://doi.org/10.64898/2026.12.01.770508"
-     },
-     {
-      "titolo": "Impact of patella resurfacing on long-term clinical outcomes in total knee arthroplasty with same contemporary design",
-      "dove": "archivio preprint",
-      "data": "2026-12-02",
-      "doi": "10.21203/rs.3.rs-11729539/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11729539/v1"
      }
     ],
     "nota": "preprint NON sottoposti a revisione: si leggono con questo peso, mai citati come prove"
