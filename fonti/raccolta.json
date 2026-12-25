@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-24T08:52:30Z",
+ "generato": "2026-12-25T08:04:45Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
@@ -900,42 +900,6 @@
       "titolo": "Knotless Remplissage: Interlocking the Anchors",
       "link": "https://www.youtube.com/shorts/dz_I37kLPi8",
       "data": "2026-12-13"
-     },
-     {
-      "canale": "Arthrex",
-      "titolo": "Knotless Remplissage: Two Anchors Through One Cannula",
-      "link": "https://www.youtube.com/shorts/msZDJx6CN94",
-      "data": "2026-12-11"
-     },
-     {
-      "canale": "Stryker",
-      "titolo": "MIPS Forceps Interview with Dr. Sivakumar",
-      "link": "https://www.youtube.com/watch?v=oHyk-gJtHBg",
-      "data": "2026-12-11"
-     },
-     {
-      "canale": "Stryker",
-      "titolo": "MIS Forceps interview with Dr. Youssef",
-      "link": "https://www.youtube.com/watch?v=ObiCaVghfCM",
-      "data": "2026-12-11"
-     },
-     {
-      "canale": "Smith+Nephew",
-      "titolo": "POLARSTEM™ Hip System 1 Million implantations: Evidence Highlights Reel",
-      "link": "https://www.youtube.com/watch?v=zjWdmBK6QVg",
-      "data": "2026-12-11"
-     },
-     {
-      "canale": "Smith+Nephew",
-      "titolo": "DAA surgical workflow: Live procedural demo with Dr George Haidukewych, USA. Featuring CATALYSTEM™",
-      "link": "https://www.youtube.com/watch?v=TTbxK3nGlR8",
-      "data": "2026-12-11"
-     },
-     {
-      "canale": "Smith+Nephew",
-      "titolo": "CATALYSTEM™ Primary Hip System. Designer Surgeon Insights: Stem design highlights",
-      "link": "https://www.youtube.com/watch?v=bXg1mXkpYAA",
-      "data": "2026-12-11"
      }
     ]
    }
@@ -1552,6 +1516,41 @@
     "finestra_giorni": 30,
     "voci": [
      {
+      "titolo": "A Hybrid Convolutional–Recurrent Deep Learning Framework for Knee Severity Classification Using Vibroarthrographic Signals",
+      "dove": "archivio preprint",
+      "data": "2026-12-24",
+      "doi": "10.21203/rs.3.rs-11253873/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11253873/v1"
+     },
+     {
+      "titolo": "SMGNFormer-BGGO: A Novel Spatial Mamba Graph Convolutional Neural Network Former Classification of Knee Osteoarthritis using Kellgren–Lawrence Grading System wi",
+      "dove": "archivio preprint",
+      "data": "2026-12-24",
+      "doi": "10.21203/rs.3.rs-12064102/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-12064102/v1"
+     },
+     {
+      "titolo": "Effect of high-intensity laser therapy added to exercise on knee extension strength, pain and function in knee osteoarthritis: a sham-controlled, non-randomized",
+      "dove": "archivio preprint",
+      "data": "2026-12-24",
+      "doi": "10.21203/rs.3.rs-12067055/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-12067055/v1"
+     },
+     {
+      "titolo": "Cell- and tissue-context-dependent iron-homeostasis and ferroptosis-related transcription in the infrapatellar fat pad in knee osteoarthritis",
+      "dove": "archivio preprint",
+      "data": "2026-12-24",
+      "doi": "10.21203/rs.3.rs-11742671/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11742671/v1"
+     },
+     {
+      "titolo": "Synovial Fluid Proteins and Their Associations With Clinical and Radiographic Features of Knee Osteoarthritis : A Cross-Sectional Study",
+      "dove": "archivio preprint",
+      "data": "2026-12-24",
+      "doi": "10.21203/rs.3.rs-11869894/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11869894/v1"
+     },
+     {
       "titolo": "A Cross-sectional Study with Resting-State Functional Magnetic Resonance Imaging to Evaluate Functional Connectivity Associated with Return to Sports After Ante",
       "dove": "archivio preprint",
       "data": "2026-12-23",
@@ -1690,41 +1689,6 @@
       "data": "2026-12-14",
       "doi": "10.21203/rs.3.rs-11502786/v1",
       "url": "https://doi.org/10.21203/rs.3.rs-11502786/v1"
-     },
-     {
-      "titolo": "Interactions of strength and mobility characteristics and their association with knee pain in male volleyball athletes",
-      "dove": "archivio preprint",
-      "data": "2026-12-12",
-      "doi": "10.21203/rs.3.rs-10850400/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-10850400/v1"
-     },
-     {
-      "titolo": "Assessment and Physiotherapy Management of a Patient with Chronic Low Back Pain and Bilateral Knee Osteoarthritis: A Single Case Report",
-      "dove": "archivio preprint",
-      "data": "2026-12-11",
-      "doi": "10.21203/rs.3.rs-12054000/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-12054000/v1"
-     },
-     {
-      "titolo": "Comparison of acute biomechanical responses to valgus control strategies and differential learning during landing in female athletes with dynamic knee valgus",
-      "dove": "archivio preprint",
-      "data": "2026-12-10",
-      "doi": "10.21203/rs.3.rs-11733088/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11733088/v1"
-     },
-     {
-      "titolo": "Short-term outcomes of modified double-bundle anterior cruciate ligament reconstruction with anterolateral ligament reconstruction and internal brace augmentati",
-      "dove": "archivio preprint",
-      "data": "2026-12-10",
-      "doi": "10.21203/rs.3.rs-11943865/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11943865/v1"
-     },
-     {
-      "titolo": "Five Wearable Inertial Measurement Units Estimate Cumulative Internal Knee Load in Early Knee Osteoarthritis in Real Time",
-      "dove": "archivio preprint",
-      "data": "2026-12-09",
-      "doi": "10.64898/2026.12.09.26369822",
-      "url": "https://doi.org/10.64898/2026.12.09.26369822"
      }
     ],
     "nota": "preprint NON sottoposti a revisione: si leggono con questo peso, mai citati come prove"
