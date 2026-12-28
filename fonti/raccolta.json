@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-27T08:50:20Z",
+ "generato": "2026-12-28T08:50:34Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
@@ -852,48 +852,6 @@
       "titolo": "Thinking About DAA? How to Implement it Safely and Confidently",
       "link": "https://www.youtube.com/watch?v=GaTl1TQnvR0",
       "data": "2026-12-15"
-     },
-     {
-      "canale": "Arthrex",
-      "titolo": "Revision for Instability After Extreme Weight Loss Using the Univers Revers™ Total Shoulder System",
-      "link": "https://www.youtube.com/watch?v=pOY2I-Yrdgk",
-      "data": "2026-12-14"
-     },
-     {
-      "canale": "Stryker",
-      "titolo": "MIS Forceps interview with Dr. Youssef and Dr. Sivakumar",
-      "link": "https://www.youtube.com/watch?v=xsqTqcsyWRI",
-      "data": "2026-12-14"
-     },
-     {
-      "canale": "Smith+Nephew",
-      "titolo": "Periprosthetic Fractures in Hip Arthoplasty: What the New Data Tells Us",
-      "link": "https://www.youtube.com/watch?v=eu8vdbLV3DY",
-      "data": "2026-12-14"
-     },
-     {
-      "canale": "Smith+Nephew",
-      "titolo": "Podcast: The changing landscape in Total Hip Arthroplasty (Part 2/2)",
-      "link": "https://www.youtube.com/watch?v=m2y9r6VBNQs",
-      "data": "2026-12-14"
-     },
-     {
-      "canale": "Smith+Nephew",
-      "titolo": "Podcast: The changing landscape in Total Hip Arthroplasty (Part 1/2)",
-      "link": "https://www.youtube.com/watch?v=_gf5dnOq1z8",
-      "data": "2026-12-14"
-     },
-     {
-      "canale": "Smith+Nephew",
-      "titolo": "Podcast: Optimising functional outcomes - Pushing the boundaries of hip replacement surgeries",
-      "link": "https://www.youtube.com/watch?v=a8es_pVS9qU",
-      "data": "2026-12-14"
-     },
-     {
-      "canale": "Smith+Nephew",
-      "titolo": "Podcast:Managing revision risk and dislocation-The role of enabling technology and surgical approach",
-      "link": "https://www.youtube.com/watch?v=yR5gZWc92lc",
-      "data": "2026-12-14"
      }
     ]
    }
