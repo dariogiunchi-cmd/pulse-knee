@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-28T09:49:53Z",
+ "generato": "2026-12-29T08:49:02Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
@@ -834,24 +834,6 @@
       "titolo": "Suzetrigine testimonial",
       "link": "https://www.youtube.com/watch?v=2iBkBN6fUcE",
       "data": "2026-12-16"
-     },
-     {
-      "canale": "Arthrex",
-      "titolo": "ContourLock™ HTO Plate With Patient-Specific Guide",
-      "link": "https://www.youtube.com/watch?v=-R84ND6npkA",
-      "data": "2026-12-15"
-     },
-     {
-      "canale": "Smith+Nephew",
-      "titolo": "Ortho Case Insight Series | Complex Tibia Fracture Management with TRIGEN™ MAX Tibia Nailing System",
-      "link": "https://www.youtube.com/watch?v=kSP-D7G702g",
-      "data": "2026-12-15"
-     },
-     {
-      "canale": "Smith+Nephew",
-      "titolo": "Thinking About DAA? How to Implement it Safely and Confidently",
-      "link": "https://www.youtube.com/watch?v=GaTl1TQnvR0",
-      "data": "2026-12-15"
      }
     ]
    }
@@ -995,9 +977,12 @@
      "pmid": "42815981",
      "titolo": "BMJ — Emulazione di trial su registro nazionale (National Joint Registry di Inghilterra, Galles, Irlanda del N",
      "citanti": [
-      "43149813"
+      "43149813",
+      "43190826"
      ],
-     "nuovi": []
+     "nuovi": [
+      "43190826"
+     ]
     },
     {
      "pmid": "42809375",
@@ -1182,9 +1167,12 @@
      "citanti": [
       "42999758",
       "43002334",
-      "43130861"
+      "43130861",
+      "43197064"
      ],
-     "nuovi": []
+     "nuovi": [
+      "43197064"
+     ]
     },
     {
      "pmid": "42668741",
@@ -1431,25 +1419,6 @@
       "tipi": [
        "Journal Article"
       ]
-     },
-     {
-      "pmid": "42953907",
-      "titolo": "Surgical Intervention for Small Osteochondral Lesions (<1 cm): Proceedings of the International Consensus Meeting on Cartilage Repair of the Ankle.",
-      "rivista": "Foot & ankle specialist",
-      "data": "2026 Oct 29",
-      "tipi": [
-       "Journal Article",
-       "Consensus Statement"
-      ]
-     },
-     {
-      "pmid": "42953767",
-      "titolo": "No significant differences between large language model prompting strategies and human experts in summarisation of 'the formal EU-US meniscus rehabilitation consensus: An ESSKA-AOS",
-      "rivista": "Journal of experimental orthopaedics",
-      "data": "2026 Oct 28",
-      "tipi": [
-       "Journal Article"
-      ]
      }
     ]
    }
@@ -1468,6 +1437,20 @@
    "dati": {
     "finestra_giorni": 30,
     "voci": [
+     {
+      "titolo": "Biomechanical Correlates of Patellofemoral Pain in Elite Adolescent Sprinters: Sex-Related Differences and Clinical Implications",
+      "dove": "archivio preprint",
+      "data": "2026-12-24",
+      "doi": "10.20944/preprints202612.2694.v1",
+      "url": "https://doi.org/10.20944/preprints202612.2694.v1"
+     },
+     {
+      "titolo": "Histologic, Spectroscopic, and Radiographic Evidence of Hyaline-Like Cartilage Formation Following Pulsed Electrical Stimulation in Advanced Knee Osteoarthritis",
+      "dove": "archivio preprint",
+      "data": "2026-12-25",
+      "doi": "10.20944/preprints202612.2745.v1",
+      "url": "https://doi.org/10.20944/preprints202612.2745.v1"
+     },
      {
       "titolo": "Historical Controls in Total Knee Arthroplasty: How Comparator Choice Changed Estimated Blood Loss Across Surgical Eras",
       "dove": "archivio preprint",
@@ -1628,20 +1611,6 @@
       "data": "2026-12-15",
       "doi": "10.64898/2026.12.14.26370450",
       "url": "https://doi.org/10.64898/2026.12.14.26370450"
-     },
-     {
-      "titolo": "Finegoldia magna knee infection after posterior cruciate ligament reconstruction identified by next-generation sequencing: a case report and literature review",
-      "dove": "archivio preprint",
-      "data": "2026-12-15",
-      "doi": "10.21203/rs.3.rs-11960690/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11960690/v1"
-     },
-     {
-      "titolo": "Perivascular Synovial Fibroblast Phenotypes Correlate with Postoperative Recovery in Knee Osteoarthritis",
-      "dove": "archivio preprint",
-      "data": "2026-12-15",
-      "doi": "10.21203/rs.3.rs-11815892/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11815892/v1"
      }
     ],
     "nota": "preprint NON sottoposti a revisione: si leggono con questo peso, mai citati come prove"
