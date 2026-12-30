@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-29T09:36:53Z",
+ "generato": "2026-12-30T08:38:00Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
@@ -620,17 +620,6 @@
        "tipo": "INTERVENTIONAL"
       },
       {
-       "nct": "NCT07846709",
-       "titolo": "Bone-Patellar Tendon-Bone Versus Quadriceps Tendon Autograft for Anterior Cruciate Ligament Reconstruction: A Non-Inferiority Trial Regarding Anterior Knee Pain",
-       "stato": "NOT_YET_RECRUITING",
-       "aggiornato": "2026-10-07",
-       "fase": [
-        "NA"
-       ],
-       "n": 150,
-       "tipo": "INTERVENTIONAL"
-      },
-      {
        "nct": "NCT03896464",
        "titolo": "Soft-tissue Quadriceps Autograft ACL-reconstruction in the Skeletally-immature vs. Hamstrings",
        "stato": "RECRUITING",
@@ -639,6 +628,17 @@
         "NA"
        ],
        "n": 352,
+       "tipo": "INTERVENTIONAL"
+      },
+      {
+       "nct": "NCT07846709",
+       "titolo": "Bone-Patellar Tendon-Bone Versus Quadriceps Tendon Autograft for Anterior Cruciate Ligament Reconstruction: A Non-Inferiority Trial Regarding Anterior Knee Pain",
+       "stato": "NOT_YET_RECRUITING",
+       "aggiornato": "2026-10-07",
+       "fase": [
+        "NA"
+       ],
+       "n": 150,
        "tipo": "INTERVENTIONAL"
       },
       {
@@ -810,30 +810,6 @@
       "titolo": "Final Tensioning a Knotless Remplissage",
       "link": "https://www.youtube.com/shorts/Cn35aq8gpCE",
       "data": "2026-12-18"
-     },
-     {
-      "canale": "Arthrex",
-      "titolo": "Syndesmosis TightRope® PRO Implant Surgical Technique Animation",
-      "link": "https://www.youtube.com/watch?v=kzcgIVh_LuM",
-      "data": "2026-12-16"
-     },
-     {
-      "canale": "Stryker",
-      "titolo": "Rhinitis anesthesia protocol video",
-      "link": "https://www.youtube.com/watch?v=210rtJsPhoc",
-      "data": "2026-12-16"
-     },
-     {
-      "canale": "Stryker",
-      "titolo": "Suzetrigine clinical review and coverage",
-      "link": "https://www.youtube.com/watch?v=438sqNsXtBc",
-      "data": "2026-12-16"
-     },
-     {
-      "canale": "Stryker",
-      "titolo": "Suzetrigine testimonial",
-      "link": "https://www.youtube.com/watch?v=2iBkBN6fUcE",
-      "data": "2026-12-16"
      }
     ]
    }
@@ -1365,7 +1341,8 @@
       "rivista": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
       "data": "2026 Nov 24",
       "tipi": [
-       "Journal Article"
+       "Journal Article",
+       "Consensus Statement"
       ]
      },
      {
@@ -1433,6 +1410,48 @@
    "dati": {
     "finestra_giorni": 30,
     "voci": [
+     {
+      "titolo": "Functional Alignment in Total Knee Arthroplasty: Impact on Ankle Parameters",
+      "dove": "archivio preprint",
+      "data": "2026-12-29",
+      "doi": "10.21203/rs.3.rs-11970922/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11970922/v1"
+     },
+     {
+      "titolo": "Effects of ERAS-based perioperative oral nutritional supplementation on dynamic changes of a modified prognostic nutritional index in patients undergoing primar",
+      "dove": "archivio preprint",
+      "data": "2026-12-29",
+      "doi": "10.21203/rs.3.rs-11747742/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11747742/v1"
+     },
+     {
+      "titolo": "Clinical Outcomes of Robotic-Assisted Versus Manual Medial Unicompartmental Knee Arthroplasty Across Body Mass Index Categories",
+      "dove": "archivio preprint",
+      "data": "2026-12-29",
+      "doi": "10.21203/rs.3.rs-12184591/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-12184591/v1"
+     },
+     {
+      "titolo": "Accelerometer-Based Navigation Versus Robotics in Total Knee Arthroplasty",
+      "dove": "archivio preprint",
+      "data": "2026-12-29",
+      "doi": "10.21203/rs.3.rs-11295887/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11295887/v1"
+     },
+     {
+      "titolo": "DPSC-Derived Nanovesicles Ameliorate Knee Osteoarthritis via the PI3K/AKT-NF-κB Signaling Axis",
+      "dove": "archivio preprint",
+      "data": "2026-12-29",
+      "doi": "10.21203/rs.3.rs-11391508/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11391508/v1"
+     },
+     {
+      "titolo": "Dysmenorrhea is associated with lower knee-extensor torque and jump height during menstruation in collegiate athletes",
+      "dove": "archivio preprint",
+      "data": "2026-12-29",
+      "doi": "10.21203/rs.3.rs-11960853/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11960853/v1"
+     },
      {
       "titolo": "Biomechanical Correlates of Patellofemoral Pain in Elite Adolescent Sprinters: Sex-Related Differences and Clinical Implications",
       "dove": "archivio preprint",
@@ -1565,48 +1584,6 @@
       "data": "2026-12-20",
       "doi": "10.21203/rs.3.rs-11509021/v1",
       "url": "https://doi.org/10.21203/rs.3.rs-11509021/v1"
-     },
-     {
-      "titolo": "Preoperative Anxiety, Intraoperative Hemodynamic Variability, and Postoperative Recovery After Primary Total Hip and Knee Arthroplasty Under Combined Spinal-Epi",
-      "dove": "archivio preprint",
-      "data": "2026-12-20",
-      "doi": "10.21203/rs.3.rs-11663462/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11663462/v1"
-     },
-     {
-      "titolo": "Patellofemoral Joint Stress and Neuromuscular Control During Forward Lunge Landing Under Fatigued Conditions",
-      "dove": "archivio preprint",
-      "data": "2026-12-18",
-      "doi": "10.21203/rs.3.rs-11716587/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11716587/v1"
-     },
-     {
-      "titolo": "Comprehensive Dose-Dependent Intra-Articular and Systemic Characterization of MIA-Induced Knee Osteoarthritis in New Zealand White Rabbits",
-      "dove": "archivio preprint",
-      "data": "2026-12-17",
-      "doi": "10.20944/preprints202612.1941.v1",
-      "url": "https://doi.org/10.20944/preprints202612.1941.v1"
-     },
-     {
-      "titolo": "Meniscus elevation measurement of volumes in microplates: accuracy and precision",
-      "dove": "archivio preprint",
-      "data": "2026-12-15",
-      "doi": "10.64898/2026.12.09.772654",
-      "url": "https://doi.org/10.64898/2026.12.09.772654"
-     },
-     {
-      "titolo": "Divergent Abdominal Subcutaneous Adipose Tissue Inflammatory Signatures Across Knee Osteoarthritis Pain States: The Study of Muscle, Mobility and Aging (SOMMA)",
-      "dove": "archivio preprint",
-      "data": "2026-12-16",
-      "doi": "10.64898/2026.12.14.773999",
-      "url": "https://doi.org/10.64898/2026.12.14.773999"
-     },
-     {
-      "titolo": "Correlating Synovial Fluid PGE  <sub>2</sub>  , NGF, and CGRP Concentrations With Patient-Reported Outcomes After Total Knee Arthroplasty",
-      "dove": "archivio preprint",
-      "data": "2026-12-15",
-      "doi": "10.64898/2026.12.14.26370450",
-      "url": "https://doi.org/10.64898/2026.12.14.26370450"
      }
     ],
     "nota": "preprint NON sottoposti a revisione: si leggono con questo peso, mai citati come prove"
