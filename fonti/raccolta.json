@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-30T09:21:04Z",
+ "generato": "2026-12-31T08:35:11Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
@@ -788,6 +788,12 @@
    "dati": {
     "video": [
      {
+      "canale": "DePuy Synthes",
+      "titolo": "DePuy Synthes. Humanly moved.",
+      "link": "https://www.youtube.com/watch?v=iDOB5tB1oLc",
+      "data": "2026-12-31"
+     },
+     {
       "canale": "Arthrex",
       "titolo": "Osteochondral Fixation in the Patella Using the ChondralTak™ Technique",
       "link": "https://www.youtube.com/watch?v=48izXQvytlQ",
@@ -1332,7 +1338,8 @@
       "rivista": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
       "data": "2026 Dec 1",
       "tipi": [
-       "Editorial"
+       "Editorial",
+       "Journal Article"
       ]
      },
      {
@@ -1410,6 +1417,27 @@
    "dati": {
     "finestra_giorni": 30,
     "voci": [
+     {
+      "titolo": "Intramuscular Histone Deacetylase Inhibition Modifies Quadriceps Remodeling and Functional Recovery Following Anterior Cruciate Ligament Injury",
+      "dove": "archivio preprint",
+      "data": "2026-12-22",
+      "doi": "10.64898/2026.12.20.775613",
+      "url": "https://doi.org/10.64898/2026.12.20.775613"
+     },
+     {
+      "titolo": "Destabilisation of the medial meniscus reveals gonadal status to be the dominant determinant of post-traumatic osteoarthritis severity in the Four Core Genotype",
+      "dove": "archivio preprint",
+      "data": "2026-12-22",
+      "doi": "10.64898/2026.12.21.775804",
+      "url": "https://doi.org/10.64898/2026.12.21.775804"
+     },
+     {
+      "titolo": "Serum Adipokines and Radiographic KL Grades in Primary Knee Osteoarthritis: A Cross-Sectional Comparative Study",
+      "dove": "archivio preprint",
+      "data": "2026-12-30",
+      "doi": "10.21203/rs.3.rs-11442832/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11442832/v1"
+     },
      {
       "titolo": "Functional Alignment in Total Knee Arthroplasty: Impact on Ankle Parameters",
       "dove": "archivio preprint",
@@ -1563,27 +1591,6 @@
       "data": "2026-12-21",
       "doi": "10.21203/rs.3.rs-11981498/v1",
       "url": "https://doi.org/10.21203/rs.3.rs-11981498/v1"
-     },
-     {
-      "titolo": "Preoperative bone morphology does not predict coronal ligament asymmetry in robotic-assisted total knee arthroplasty: the CLAK classification",
-      "dove": "archivio preprint",
-      "data": "2026-12-21",
-      "doi": "10.21203/rs.3.rs-12011777/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-12011777/v1"
-     },
-     {
-      "titolo": "Morphometry of the anterior cruciate ligament footprints and the anterolateral ligament: a cadaveric study of 30 embalmed knees from South India",
-      "dove": "archivio preprint",
-      "data": "2026-12-21",
-      "doi": "10.21203/rs.3.rs-12083053/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-12083053/v1"
-     },
-     {
-      "titolo": "Customized focal knee resurfacing for femoral chondral lesions: 10-year patient experiences and clinical outcomes",
-      "dove": "archivio preprint",
-      "data": "2026-12-20",
-      "doi": "10.21203/rs.3.rs-11509021/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11509021/v1"
      }
     ],
     "nota": "preprint NON sottoposti a revisione: si leggono con questo peso, mai citati come prove"
