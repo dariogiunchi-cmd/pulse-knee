@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-31T09:27:12Z",
+ "generato": "2027-01-01T08:54:00Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
@@ -21,6 +21,15 @@
       "reason_for_recall": "The device has been delivered with a pre-assembled locking screw that had been inserted from the wrong side into the male taper of a fusion nail component.",
       "root_cause_description": "Process control",
       "event_date_initiated": "2026-10-28",
+      "recall_status": "Open, Classified",
+      "sorvegliata": false
+     },
+     {
+      "recalling_firm": "AVID Medical, Inc.",
+      "product_description": "Halyard TOTAL KNEE;\r\nModel/Catalog Number: GBTK48-01;\r\nSoftware Version: No;\r\nProduct Description: Convenience Kit;\r\nComponent: No",
+      "reason_for_recall": "Missing and incorrect piggyback components within the kit.",
+      "root_cause_description": "Process control",
+      "event_date_initiated": "2026-10-05",
       "recall_status": "Open, Classified",
       "sorvegliata": false
      },
@@ -89,7 +98,7 @@
      },
      {
       "recalling_firm": "Medline Industries, LP",
-      "product_description": "MEDLINE convenience kits labeled as:  \n1) TOTAL JOINT KIT, Medline Kit SKU DYKS1574A; \n2) TOTAL KNEE BASIC, Medline Kit SKU DYNJ902378J; \n3) TOTAL HIP, Medline Kit SKU DYNJ903492K; \n4) ANTERIOR HIP, Medline Kit SKU DYNJ903493I; \n5) ANTERIOR HIP, Medline Kit SKU DYNJ903493J; \n6) ANTERIOR HIP, Medline Kit SKU DYNJ903493K; \n7) TOTAL HIP, Medline Kit SKU DYNJ906665G; \n8) TOTAL KNEE, Medline Kit SKU DYNJ906666J; \n9) TOTAL HIP-LF, Medline Kit SKU DYNJ909000A; \n10) TOTAL KNEE-LF, Medline Kit SKU DYNJ909002A; \n11) TOTAL HIP W NAVIGATION NO SYR, Medline Kit SKU DYNJ909068B; \n12) TOTAL JOINT, Medline Kit SKU DYNJ909069B; \n13) TOTAL KNEE, Medline Kit SKU DYNJ909070C; \n14) TOTAL KNEE W NAVIGATION NO SYR, Medline Kit SKU DYNJ909071B; \n15) TOTAL KNEE W NAVIGATION, Medline Kit SKU DYNJ909071C; \n16) MHCZ TOTAL KNEE, Medline Kit SKU DYNJ909534; \n17) MHCZ TOTAL KNEE, Medline Kit SKU DYNJ909534A; \n18) MHCZ TOTAL KNEE, Medline Kit SKU DYNJ909534B; \n19) ANTERIOR HIP, Medline Kit SKU DYNJ909640F; \n20) POSTERIOR HIP, Medline Kit SKU DYNJ909642D; \n21) TOTAL KNEE, Medline Kit SKU DYNJ909643D; \n22) TOTAL KNEE, Medline Kit SKU DYNJ909643F; \n23) TOTAL JOINT, Medline Kit SKU DYNJ910002A; \n24) TOTAL KNEE, Medline Kit SKU DYNJ910354A; \n25) TOTAL HIP, Medline Kit SKU DYNJ910813; \n26) ANTERIOR HIP, Medline Kit SKU DYNJ911083.",
+      "product_description": "MEDLINE convenience kits labeled as:  \r\n1) TOTAL JOINT KIT, Medline Kit SKU DYKS1574A; \r\n2) TOTAL KNEE BASIC, Medline Kit SKU DYNJ902378J; \r\n3) TOTAL HIP, Medline Kit SKU DYNJ903492K; \r\n4) ANTERIOR HIP, Medline Kit SKU DYNJ903493I; \r\n5) ANTERIOR HIP, Medline Kit SKU DYNJ903493J; \r\n6) ANTERIOR HIP, Medline Kit SKU DYNJ903493K; \r\n7) TOTAL HIP, Medline Kit SKU DYNJ906665G; \r\n8) TOTAL KNEE, Medline Kit SKU DYNJ906666J; \r\n9) TOTAL HIP-LF, Medline Kit SKU DYNJ909000A; \r\n10) TOTAL KNEE-LF, Medline Kit SKU DYNJ909002A; \r\n11) TOTAL HIP W NAVIGATION NO SYR, Medline Kit SKU DYNJ909068B; \r\n12) TOTAL JOINT, Medline Kit SKU DYNJ909069B; \r\n13) TOTAL KNEE, Medline Kit SKU DYNJ909070C; \r\n14) TOTAL KNEE W NAVIGATION NO SYR, Medline Kit SKU DYNJ909071B; \r\n15) TOTAL KNEE W NAVIGATION, Medline Kit SKU DYNJ909071C; \r\n16) MHCZ TOTAL KNEE, Medline Kit SKU DYNJ909534; \r\n17) MHCZ TOTAL KNEE, Medline Kit SKU DYNJ909534A; \r\n18) MHCZ TOTAL KNEE, Medline Kit SKU DYNJ909534B; \r\n19) ANTERIOR HIP, Medline Kit SKU DYNJ909640F; \r\n20) POSTERIOR HIP, Medline Kit SKU DYNJ909642D; \r\n21) TOTAL KNEE, Medline Kit SKU DYNJ909643D; \r\n22) TOTAL KNEE, Medline Kit SKU DYNJ909643F; \r\n23) TOTAL JOINT, Medline Kit SKU DYNJ910002A; \r\n24) TOTAL KNEE, Medline Kit SKU DYNJ910354A; \r\n25) TOTAL HIP, Medline Kit SKU DYNJ910813; \r\n26) ANTERIOR HIP, Medline Kit SKU DYNJ911083.",
       "reason_for_recall": "Medline Industries, LP is issuing a recall for specific Medline kits containing B. Braun convenience kits that include Bupivacaine Hydrochloride in Dextrose Injection, USP. B. Braun Medical Inc. was notified by their supplier, Spectra Medical Devices, LLC of a product recall from Huons Co, Ltd., the manufacturer of Bupivacaine Hydrochloride in Dextrose Injection, USP. Huons Co, Ltd. has issued a voluntary recall of this product due to quality issues.",
       "root_cause_description": "Under Investigation by firm",
       "event_date_initiated": "2026-06-05",
@@ -131,15 +140,6 @@
       "event_date_initiated": "2026-05-20",
       "recall_status": "Open, Classified",
       "sorvegliata": false
-     },
-     {
-      "recalling_firm": "DEPUY (IRELAND)",
-      "product_description": "Depuy Synthes, ATTUNE Revision Hinge Knee Hinge Housing Components with the below product descriptions and Part Codes.\n\n1. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN B; Part Number: 151730010. \n\n2. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN C; Part Number: 151730012. \n\n3. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN D; Part Number: 151730014. \n\n4. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN E; Part Number: 151730016. \n\n5. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN F; Part Number: 151730018. \n\n6. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN G; Part Number: 151730020. \n\n7. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN H; Part Number: 151730022. \n\n8. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN I; Part Number: 151730024. \n\n9. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN J; Part Number: 151730026. \n\n10. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN K; Part Number: 151730028. \n\n11. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN L; Part Number: 151730030. \n\n12. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN M; Part Number: 151730032. \n\n13. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN N; Part Number: 151730034. \n\n14. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN P; Part Number: 151730038. \n\n15. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN Q; Part Number: 151730040. \n\n16. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN R; Part Number: 151730042. \n\n17. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN S; Part Number: 151730044. \n\n18. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN T; Part Number: 151730046. \n\n19. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN U; Part Number: 151730048. \n\n20. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN V; Part Number: 151730050. \n\n21. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN W; Part Number: 151730052. \n\n22. ATTUNE KNEE SYSTEM REVISION HINGE HOUSING COMPONENT AND CROSSPIN X; Part Number: 151730036.",
-      "reason_for_recall": "The external sterile packaging was found adhered to the internal sterile packaging, potentially compromising sterility.",
-      "root_cause_description": "Under Investigation by firm",
-      "event_date_initiated": "2026-05-19",
-      "recall_status": "Open, Classified",
-      "sorvegliata": true
      }
     ],
     "enforcement": [
@@ -810,12 +810,6 @@
       "titolo": "VELYS Robotic-Assisted Knee Replacement Patient Education",
       "link": "https://www.youtube.com/watch?v=L6NNvv_RYDY",
       "data": "2026-12-21"
-     },
-     {
-      "canale": "Arthrex",
-      "titolo": "Final Tensioning a Knotless Remplissage",
-      "link": "https://www.youtube.com/shorts/Cn35aq8gpCE",
-      "data": "2026-12-18"
      }
     ]
    }
@@ -1222,17 +1216,23 @@
       "43001212",
       "43145504",
       "43149813",
-      "43181636"
+      "43181636",
+      "43214378"
      ],
-     "nuovi": []
+     "nuovi": [
+      "43214378"
+     ]
     },
     {
      "pmid": "42545819",
      "titolo": "KSSTA — Il ginocchio tedesco raccomanda un approccio individuale allo slope aumentato nel LCA (Deutsche Kniege",
      "citanti": [
-      "42999539"
+      "42999539",
+      "43208744"
      ],
-     "nuovi": []
+     "nuovi": [
+      "43208744"
+     ]
     },
     {
      "pmid": "42610516",
@@ -1418,6 +1418,13 @@
     "finestra_giorni": 30,
     "voci": [
      {
+      "titolo": "Regional and Institutional Variation in Waiting Times for Elective Knee and Hip Arthroplasty in Hungary: A Nationwide Cross-Sectional Study",
+      "dove": "archivio preprint",
+      "data": "2026-12-31",
+      "doi": "10.21203/rs.3.rs-11812402/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11812402/v1"
+     },
+     {
       "titolo": "Intramuscular Histone Deacetylase Inhibition Modifies Quadriceps Remodeling and Functional Recovery Following Anterior Cruciate Ligament Injury",
       "dove": "archivio preprint",
       "data": "2026-12-22",
@@ -1584,13 +1591,6 @@
       "data": "2026-12-21",
       "doi": "10.21203/rs.3.rs-11862247/v1",
       "url": "https://doi.org/10.21203/rs.3.rs-11862247/v1"
-     },
-     {
-      "titolo": "Early Patellofemoral Radiographic Changes After Mobile- Bearing Medial Unicompartmental Knee Arthroplasty With or Without Patelloplasty: A Retrospective Cohort ",
-      "dove": "archivio preprint",
-      "data": "2026-12-21",
-      "doi": "10.21203/rs.3.rs-11981498/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11981498/v1"
      }
     ],
     "nota": "preprint NON sottoposti a revisione: si leggono con questo peso, mai citati come prove"
