@@ -1,5 +1,5 @@
 {
- "generato": "2027-01-01T08:54:00Z",
+ "generato": "2027-01-01T09:47:15Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
@@ -1219,9 +1219,7 @@
       "43181636",
       "43214378"
      ],
-     "nuovi": [
-      "43214378"
-     ]
+     "nuovi": []
     },
     {
      "pmid": "42545819",
@@ -1230,9 +1228,7 @@
       "42999539",
       "43208744"
      ],
-     "nuovi": [
-      "43208744"
-     ]
+     "nuovi": []
     },
     {
      "pmid": "42610516",
