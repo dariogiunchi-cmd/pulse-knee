@@ -1,5 +1,5 @@
 {
- "generato": "2027-01-01T09:47:15Z",
+ "generato": "2027-01-02T08:29:01Z",
  "nota": "Raccolta automatica da API ufficiali e feed pubblici. Ogni fonte dichiara il suo esito: «non risposto» significa che stanotte quella fonte NON è stata verificata.",
  "fonti": {
   "openfda": {
@@ -1270,6 +1270,25 @@
     "finestra_giorni": 60,
     "voci": [
      {
+      "pmid": "43263939",
+      "titolo": "The 2026 Formal EU-US ACL Rehabilitation Consensus: An ESSKA-AOSSM-AASPT Initiative: Part I-Prevention, Nonoperative Treatment, and Prerehabilitation.",
+      "rivista": "JOSPT open",
+      "data": "2027 Jan",
+      "tipi": [
+       "Journal Article",
+       "Consensus Statement"
+      ]
+     },
+     {
+      "pmid": "43263911",
+      "titolo": "The 2026 formal EU-US ACL rehabilitation consensus: An ESSKA-AOSSM-AASPT initiative. Part I-Prevention, non-operative treatment and pre-rehabilitation.",
+      "rivista": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "data": "2027 Jan 1",
+      "tipi": [
+       "Journal Article"
+      ]
+     },
+     {
       "pmid": "43219253",
       "titolo": "The 2026 formal EU-Asian consensus on the management of meniscus ramp lesions and root tears: An ESSKA-APKASS initiative. Part I. Ramp lesions.",
       "rivista": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
@@ -1413,6 +1432,13 @@
    "dati": {
     "finestra_giorni": 30,
     "voci": [
+     {
+      "titolo": "Biomechanical Comparative Analysis of Four Surgical Modalities for Anterior Cruciate Ligament Reconstruction",
+      "dove": "archivio preprint",
+      "data": "2027-01-01",
+      "doi": "10.21203/rs.3.rs-11566096/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11566096/v1"
+     },
      {
       "titolo": "Regional and Institutional Variation in Waiting Times for Elective Knee and Hip Arthroplasty in Hungary: A Nationwide Cross-Sectional Study",
       "dove": "archivio preprint",
@@ -1580,13 +1606,6 @@
       "data": "2026-12-21",
       "doi": "10.21203/rs.3.rs-11802158/v1",
       "url": "https://doi.org/10.21203/rs.3.rs-11802158/v1"
-     },
-     {
-      "titolo": "The clinical and imaging effectiveness of intra-articular injection of Autologous Apheresis Platelet-Rich Plasma for the treatment of knee osteoarthritis: a ret",
-      "dove": "archivio preprint",
-      "data": "2026-12-21",
-      "doi": "10.21203/rs.3.rs-11862247/v1",
-      "url": "https://doi.org/10.21203/rs.3.rs-11862247/v1"
      }
     ],
     "nota": "preprint NON sottoposti a revisione: si leggono con questo peso, mai citati come prove"
